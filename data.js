@@ -1,13 +1,14 @@
 (function () {
   const sections = [
-    { file: "a1.js", varName: "A1_MATERIALS" },
-    { file: "a2.js", varName: "A2_MATERIALS" },
-    { file: "b1.js", varName: "B1_MATERIALS" },
-    { file: "b2.js", varName: "B2_MATERIALS" },
-    { file: "c1-c2.js", varName: "C1_C2_MATERIALS" },
-    { file: "icpc.js", varName: "ICPC_MATERIALS" },
-    { file: "exam.js", varName: "EXAM_MATERIALS" }
+    { file: "materials/a1.js", varName: "A1_MATERIALS" },
+    { file: "materials/a2.js", varName: "A2_MATERIALS" },
+    { file: "materials/b1.js", varName: "B1_MATERIALS" },
+    { file: "materials/b2.js", varName: "B2_MATERIALS" },
+    { file: "materials/c1-c2.js", varName: "C1_C2_MATERIALS" },
+    { file: "materials/icpc.js", varName: "ICPC_MATERIALS" },
+    { file: "materials/exam.js", varName: "EXAM_MATERIALS" }
   ];
+
 
   const currentScript = document.currentScript;
   const baseUrl = currentScript && currentScript.src

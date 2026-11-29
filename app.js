@@ -1134,7 +1134,23 @@ document.addEventListener('DOMContentLoaded', () => {
   loadVocabState();
   purgeLegacyAuth();
   updateThemeToggle();
-  restoreLastRoute();
+
+  function boot() {
+    console.log("Загружено материалов:", (window.MATERIALS || []).length);
+    restoreLastRoute();
+  }
+
+  if (window.MATERIALS_READY && typeof window.MATERIALS_READY.then === 'function') {
+    window.MATERIALS_READY.then(boot).catch(err => {
+      console.error('Ошибка загрузки материалов:', err);
+      app.innerHTML = '<p>Не удалось загрузить материалы. Проверьте консоль.</p>';
+    });
+  } else if (Array.isArray(window.MATERIALS)) {
+    boot();
+  } else {
+    console.error('MATERIALS_READY и MATERIALS не найдены.');
+    app.innerHTML = '<p>Материалы не загружены.</p>';
+  }
 });
 
 document.addEventListener('toggle', (e) => {

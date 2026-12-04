@@ -1350,14 +1350,20 @@ html[data-theme="midnight"] .article-footer::before {
 }
 
 .article-nav .btn {
-  max-width: 48%;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  flex: 1; 
+  white-space: normal; 
+  overflow-wrap: anywhere; 
+  display: flex; 
+  padding: 14px 24px; 
+}
+
+.article-nav .btn:first-child {
+  justify-content: flex-start;
   text-align: left;
 }
 
 .article-nav .btn:last-child {
+  justify-content: flex-end;
   text-align: right;
 }
 

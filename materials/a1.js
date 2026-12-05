@@ -936,7 +936,7 @@ window.A1_MATERIALS = [
 <tr><td><b>difficult</b></td><td>трудный</td><td>English is not difficult.</td></tr>
 </table>` },
 { id: 1101, level: "A1", category: "reading", topic: "reading-family", title: "01. My Family — Моя семья", content: `<div class="audio-placeholder" data-audio="audio/a1/a1-my-family.mp3">
-  🔊 <i>Аудио: будет добавлено (audio/a1/a1-my-family.mp3)</i>
+  🔊 <i>Аудио: (audio/a1/a1-my-family.mp3)</i>
 </div>
 
 <h3>English</h3>
@@ -974,7 +974,7 @@ window.A1_MATERIALS = [
 <li>The cat is black. → [[False]]</li>
 </ol>` },
 { id: 1102, level: "A1", category: "reading", topic: "reading-routine", title: "02. My Daily Routine — Мой распорядок дня", content: `<div class="audio-placeholder" data-audio="audio/a1/a1-my-routine.mp3">
-  🔊 <i>Аудио: будет добавлено (audio/a1/a1-my-routine.mp3)</i>
+  🔊 <i>Аудио: (audio/a1/a1-my-routine.mp3)</i>
 </div>
 
 <h3>English</h3>
@@ -1015,7 +1015,7 @@ window.A1_MATERIALS = [
 <li>I go to [[bed]] at ten o'clock.</li>
 </ol>` },
 { id: 1103, level: "A1", category: "reading", topic: "reading-house", title: "03. My House — Мой дом", content: `<div class="audio-placeholder" data-audio="audio/a1/a1-my-house.mp3">
-  🔊 <i>Аудио: будет добавлено (audio/a1/a1-my-house.mp3)</i>
+  🔊 <i>Аудио: (audio/a1/a1-my-house.mp3)</i>
 </div>
 
 <h3>English</h3>
@@ -1056,7 +1056,7 @@ window.A1_MATERIALS = [
 <li>The bed is [[near]] (near / in) the window.</li>
 </ol>` },
 { id: 1104, level: "A1", category: "reading", topic: "reading-best-friend", title: "04. My Best Friend — Мой лучший друг", content: `<div class="audio-placeholder" data-audio="audio/a1/a1-my-best-friend.mp3">
-  🔊 <i>Аудио: будет добавлено (audio/a1/a1-my-best-friend.mp3)</i>
+  🔊 <i>Аудио: (audio/a1/a1-my-best-friend.mp3)</i>
 </div>
 
 <h3>English</h3>
@@ -1090,7 +1090,7 @@ window.A1_MATERIALS = [
 <li>What do they do at weekends? → [[watch films|watch movies|they watch films|they watch movies]]</li>
 </ol>` },
 { id: 1105, level: "A1", category: "reading", topic: "reading-food", title: "05. My Favourite Food — Моя любимая еда", content: `<div class="audio-placeholder" data-audio="audio/a1/a1-my-favourite-food.mp3">
-  🔊 <i>Аудио: будет добавлено (audio/a1/a1-my-favourite-food.mp3)</i>
+  🔊 <i>Аудио: (audio/a1/a1-my-favourite-food.mp3)</i>
 </div>
 
 <h3>English</h3>
@@ -1124,7 +1124,7 @@ window.A1_MATERIALS = [
 <li>Who does the person cook with? → [[mother|with mother|with my mother|mum|with mum]]</li>
 </ol>` },
 { id: 1106, level: "A1", category: "reading", topic: "reading-weekend", title: "06. My Weekend — Мои выходные", content: `<div class="audio-placeholder" data-audio="audio/a1/a1-my-weekend.mp3">
-  🔊 <i>Аудио: будет добавлено (audio/a1/a1-my-weekend.mp3)</i>
+  🔊 <i>Аудио: (audio/a1/a1-my-weekend.mp3)</i>
 </div>
 
 <h3>English</h3>
@@ -1161,7 +1161,7 @@ window.A1_MATERIALS = [
 <li>What do they do together? → [[have lunch and talk|lunch and talk|talk and have lunch|play board games]]</li>
 </ol>` },
 { id: 1107, level: "A1", category: "reading", topic: "reading-london", title: "07. A Day in London — День в Лондоне", content: `<div class="audio-placeholder" data-audio="audio/a1/a1-a-day-in-london.mp3">
-  🔊 <i>Аудио: будет добавлено (audio/a1/a1-a-day-in-london.mp3)</i>
+  🔊 <i>Аудио: (audio/a1/a1-a-day-in-london.mp3)</i>
 </div>
 
 <h3>English</h3>
@@ -1197,7 +1197,7 @@ window.A1_MATERIALS = [
 <li>What does he buy for his family? → [[souvenirs|souvenir|some souvenirs]]</li>
 </ol>` },
 { id: 1108, level: "A1", category: "reading", topic: "reading-plans", title: "08. My Plans for Tomorrow — Мои планы на завтра", content: `<div class="audio-placeholder" data-audio="audio/a1/a1-my-plans.mp3">
-  🔊 <i>Аудио: будет добавлено (audio/a1/a1-my-plans.mp3)</i>
+  🔊 <i>Аудио: (audio/a1/a1-my-plans.mp3)</i>
 </div>
 
 <h3>English</h3>

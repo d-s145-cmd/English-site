@@ -935,8 +935,8 @@ window.A1_MATERIALS = [
 <tr><td><b>easy</b></td><td>лёгкий</td><td>The test is easy.</td></tr>
 <tr><td><b>difficult</b></td><td>трудный</td><td>English is not difficult.</td></tr>
 </table>` },
-{ id: 1101, level: "A1", category: "reading", topic: "reading-family", title: "01. My Family — Моя семья", content: `<div class="audio-placeholder" data-audio="audio/a1-my-family.mp3">
-  🔊 <i>Аудио: будет добавлено (audio/a1-my-family.mp3)</i>
+{ id: 1101, level: "A1", category: "reading", topic: "reading-family", title: "01. My Family — Моя семья", content: `<div class="audio-placeholder" data-audio="audio/a1/a1-my-family.mp3">
+  🔊 <i>Аудио: будет добавлено (audio/a1/a1-my-family.mp3)</i>
 </div>
 
 <h3>English</h3>
@@ -973,8 +973,8 @@ window.A1_MATERIALS = [
 <li>Her brother likes football. → [[True]]</li>
 <li>The cat is black. → [[False]]</li>
 </ol>` },
-{ id: 1102, level: "A1", category: "reading", topic: "reading-routine", title: "02. My Daily Routine — Мой распорядок дня", content: `<div class="audio-placeholder" data-audio="audio/a1-my-routine.mp3">
-  🔊 <i>Аудио: будет добавлено (audio/a1-my-routine.mp3)</i>
+{ id: 1102, level: "A1", category: "reading", topic: "reading-routine", title: "02. My Daily Routine — Мой распорядок дня", content: `<div class="audio-placeholder" data-audio="audio/a1/a1-my-routine.mp3">
+  🔊 <i>Аудио: будет добавлено (audio/a1/a1-my-routine.mp3)</i>
 </div>
 
 <h3>English</h3>
@@ -1014,8 +1014,8 @@ window.A1_MATERIALS = [
 <li>I [[watch]] TV in the evening.</li>
 <li>I go to [[bed]] at ten o'clock.</li>
 </ol>` },
-{ id: 1103, level: "A1", category: "reading", topic: "reading-house", title: "03. My House — Мой дом", content: `<div class="audio-placeholder" data-audio="audio/a1-my-house.mp3">
-  🔊 <i>Аудио: будет добавлено (audio/a1-my-house.mp3)</i>
+{ id: 1103, level: "A1", category: "reading", topic: "reading-house", title: "03. My House — Мой дом", content: `<div class="audio-placeholder" data-audio="audio/a1/a1-my-house.mp3">
+  🔊 <i>Аудио: будет добавлено (audio/a1/a1-my-house.mp3)</i>
 </div>
 
 <h3>English</h3>
@@ -1055,8 +1055,8 @@ window.A1_MATERIALS = [
 <li>The books are [[on]] (on / under) the table.</li>
 <li>The bed is [[near]] (near / in) the window.</li>
 </ol>` },
-{ id: 1104, level: "A1", category: "reading", topic: "reading-best-friend", title: "04. My Best Friend — Мой лучший друг", content: `<div class="audio-placeholder" data-audio="audio/a1-my-best-friend.mp3">
-  🔊 <i>Аудио: будет добавлено (audio/a1-my-best-friend.mp3)</i>
+{ id: 1104, level: "A1", category: "reading", topic: "reading-best-friend", title: "04. My Best Friend — Мой лучший друг", content: `<div class="audio-placeholder" data-audio="audio/a1/a1-my-best-friend.mp3">
+  🔊 <i>Аудио: будет добавлено (audio/a1/a1-my-best-friend.mp3)</i>
 </div>
 
 <h3>English</h3>
@@ -1089,8 +1089,8 @@ window.A1_MATERIALS = [
 <li>Where do the friends go? → [[to the park|the park|park]]</li>
 <li>What do they do at weekends? → [[watch films|watch movies|they watch films|they watch movies]]</li>
 </ol>` },
-{ id: 1105, level: "A1", category: "reading", topic: "reading-food", title: "05. My Favourite Food — Моя любимая еда", content: `<div class="audio-placeholder" data-audio="audio/a1-my-favourite-food.mp3">
-  🔊 <i>Аудио: будет добавлено (audio/a1-my-favourite-food.mp3)</i>
+{ id: 1105, level: "A1", category: "reading", topic: "reading-food", title: "05. My Favourite Food — Моя любимая еда", content: `<div class="audio-placeholder" data-audio="audio/a1/a1-my-favourite-food.mp3">
+  🔊 <i>Аудио: будет добавлено (audio/a1/a1-my-favourite-food.mp3)</i>
 </div>
 
 <h3>English</h3>
@@ -1123,8 +1123,8 @@ window.A1_MATERIALS = [
 <li>What does the person drink? → [[water and fresh juice|fresh juice and water|coffee with milk|coffee]]</li>
 <li>Who does the person cook with? → [[mother|with mother|with my mother|mum|with mum]]</li>
 </ol>` },
-{ id: 1106, level: "A1", category: "reading", topic: "reading-weekend", title: "06. My Weekend — Мои выходные", content: `<div class="audio-placeholder" data-audio="audio/a1-my-weekend.mp3">
-  🔊 <i>Аудио: будет добавлено (audio/a1-my-weekend.mp3)</i>
+{ id: 1106, level: "A1", category: "reading", topic: "reading-weekend", title: "06. My Weekend — Мои выходные", content: `<div class="audio-placeholder" data-audio="audio/a1/a1-my-weekend.mp3">
+  🔊 <i>Аудио: будет добавлено (audio/a1/a1-my-weekend.mp3)</i>
 </div>
 
 <h3>English</h3>
@@ -1160,8 +1160,8 @@ window.A1_MATERIALS = [
 <li>Where does the person go on Sunday? → [[to visit grandparents|visits grandparents|grandparents|visit grandparents]]</li>
 <li>What do they do together? → [[have lunch and talk|lunch and talk|talk and have lunch|play board games]]</li>
 </ol>` },
-{ id: 1107, level: "A1", category: "reading", topic: "reading-london", title: "07. A Day in London — День в Лондоне", content: `<div class="audio-placeholder" data-audio="audio/a1-a-day-in-london.mp3">
-  🔊 <i>Аудио: будет добавлено (audio/a1-a-day-in-london.mp3)</i>
+{ id: 1107, level: "A1", category: "reading", topic: "reading-london", title: "07. A Day in London — День в Лондоне", content: `<div class="audio-placeholder" data-audio="audio/a1/a1-a-day-in-london.mp3">
+  🔊 <i>Аудио: будет добавлено (audio/a1/a1-a-day-in-london.mp3)</i>
 </div>
 
 <h3>English</h3>
@@ -1196,8 +1196,8 @@ window.A1_MATERIALS = [
 <li>What does he eat and drink? → [[a sandwich and hot chocolate|hot chocolate and a sandwich|sandwich and hot chocolate]]</li>
 <li>What does he buy for his family? → [[souvenirs|souvenir|some souvenirs]]</li>
 </ol>` },
-{ id: 1108, level: "A1", category: "reading", topic: "reading-plans", title: "08. My Plans for Tomorrow — Мои планы на завтра", content: `<div class="audio-placeholder" data-audio="audio/a1-my-plans.mp3">
-  🔊 <i>Аудио: будет добавлено (audio/a1-my-plans.mp3)</i>
+{ id: 1108, level: "A1", category: "reading", topic: "reading-plans", title: "08. My Plans for Tomorrow — Мои планы на завтра", content: `<div class="audio-placeholder" data-audio="audio/a1/a1-my-plans.mp3">
+  🔊 <i>Аудио: будет добавлено (audio/a1/a1-my-plans.mp3)</i>
 </div>
 
 <h3>English</h3>
@@ -1259,8 +1259,8 @@ window.A1_MATERIALS = [
 <tr><td>supermarket</td><td>супермаркет</td></tr>
 <tr><td>homework</td><td>домашнее задание</td></tr>
 </table>` },
-{ id: 1306, level: "A1", category: "listening", topic: "listening-airport-checkin", title: "01. At the Airport Check-in — Регистрация в аэропорту", content: `<div class="audio-placeholder" data-audio="listening/a1-airport-checkin.mp3">
-  🔊 <i>Аудио: будет добавлено (listening/a1-airport-checkin.mp3)</i>
+{ id: 1306, level: "A1", category: "listening", topic: "listening-airport-checkin", title: "01. At the Airport Check-in — Регистрация в аэропорту", content: `<div class="audio-placeholder" data-audio="listening/a1/a1-airport-checkin.mp3">
+  🔊 <i>Аудио: будет добавлено (listening/a1/a1-airport-checkin.mp3)</i>
 </div>
 <h3>Task 1 — Choose the correct option</h3>
 <ol>
@@ -1296,8 +1296,8 @@ window.A1_MATERIALS = [
 <p><b>Task 1:</b> 1-b, 2-a, 3-a, 4-b, 5-b</p>
 <p><b>Task 2:</b> 1-T, 2-F, 3-T, 4-F, 5-T</p>
 </details>` },
-{ id: 1307, level: "A1", category: "listening", topic: "listening-hotel-checkin", title: "02. At the Hotel — В гостинице", content: `<div class="audio-placeholder" data-audio="listening/a1-hotel-checkin.mp3">
-  🔊 <i>Аудио: будет добавлено (listening/a1-hotel-checkin.mp3)</i>
+{ id: 1307, level: "A1", category: "listening", topic: "listening-hotel-checkin", title: "02. At the Hotel — В гостинице", content: `<div class="audio-placeholder" data-audio="listening/a1/a1-hotel-checkin.mp3">
+  🔊 <i>Аудио: будет добавлено (listening/a1/a1-hotel-checkin.mp3)</i>
 </div>
 <h3>Task 1 — Choose the correct option</h3>
 <ol>
@@ -1331,8 +1331,8 @@ window.A1_MATERIALS = [
 <p><b>Task 1:</b> 1-b, 2-b, 3-b, 4-b, 5-b</p>
 <p><b>Task 2:</b> 1-F, 2-T, 3-T, 4-T, 5-F</p>
 </details>` },
-{ id: 1308, level: "A1", category: "listening", topic: "listening-weather-forecast", title: "03. Weather Forecast — Прогноз погоды", content: `<div class="audio-placeholder" data-audio="listening/a1-weather-forecast.mp3">
-  🔊 <i>Аудио: будет добавлено (listening/a1-weather-forecast.mp3)</i>
+{ id: 1308, level: "A1", category: "listening", topic: "listening-weather-forecast", title: "03. Weather Forecast — Прогноз погоды", content: `<div class="audio-placeholder" data-audio="listening/a1/a1-weather-forecast.mp3">
+  🔊 <i>Аудио: будет добавлено (listening/a1/a1-weather-forecast.mp3)</i>
 </div>
 <h3>Task 1 — Choose the correct option</h3>
 <ol>
@@ -1359,8 +1359,8 @@ window.A1_MATERIALS = [
 <p><b>Task 1:</b> 1-c, 2-c, 3-c, 4-a, 5-a</p>
 <p><b>Task 2:</b> 1-F, 2-T, 3-T, 4-T, 5-F</p>
 </details>` },
-{ id: 1309, level: "A1", category: "listening", topic: "listening-my-weekend", title: "04. My Weekend — Мои выходные", content: `<div class="audio-placeholder" data-audio="listening/a1-my-weekend.mp3">
-  🔊 <i>Аудио: будет добавлено (listening/a1-my-weekend.mp3)</i>
+{ id: 1309, level: "A1", category: "listening", topic: "listening-my-weekend", title: "04. My Weekend — Мои выходные", content: `<div class="audio-placeholder" data-audio="listening/a1/a1-my-weekend.mp3">
+  🔊 <i>Аудио: будет добавлено (listening/a1/a1-my-weekend.mp3)</i>
 </div>
 <h3>Task 1 — Choose the correct option</h3>
 <ol>
@@ -1387,8 +1387,8 @@ window.A1_MATERIALS = [
 <p><b>Task 1:</b> 1-b, 2-a, 3-b, 4-b, 5-c</p>
 <p><b>Task 2:</b> 1-T, 2-F, 3-T, 4-F, 5-T</p>
 </details>` },
-{ id: 1310, level: "A1", category: "listening", topic: "listening-doctor-simple", title: "05. At the Doctor — У врача", content: `<div class="audio-placeholder" data-audio="listening/a1-doctor-simple.mp3">
-  🔊 <i>Аудио: будет добавлено (listening/a1-doctor-simple.mp3)</i>
+{ id: 1310, level: "A1", category: "listening", topic: "listening-doctor-simple", title: "05. At the Doctor — У врача", content: `<div class="audio-placeholder" data-audio="listening/a1/a1-doctor-simple.mp3">
+  🔊 <i>Аудио: будет добавлено (listening/a1/a1-doctor-simple.mp3)</i>
 </div>
 <h3>Task 1 — Choose the correct option</h3>
 <ol>

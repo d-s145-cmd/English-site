@@ -612,225 +612,513 @@ window.C1_C2_MATERIALS = [
 <li>What does the author mean by "dialectical"? → [[gains and losses are often inseparable|inseparable gains and losses]]</li>
 <li>What does the author ask of us? → [[hold hope with humility|hope with humility]]</li>
 </ol>` },
-{ id: 4306, level: "C1", category: "listening", topic: "listening-urban-loneliness", title: "01. Urban Loneliness — Городское одиночество", content: `<div class="audio-placeholder" data-audio="listening/c1/c1-urban-loneliness.mp3">
-  🔊 <i>Аудио: (listening/c1/c1-urban-loneliness.mp3)</i>
+{ id: 4306, level: "C1", category: "listening", topic: "listening-cultural-neutrality", title: "01. Panel: Can Cultural Institutions Be Neutral?", content: `<div class="audio-placeholder" data-audio="listening/c1/c1-cultural-neutrality.mp3">
+  🔊 <i>Аудио: (listening/c1/c1-cultural-neutrality.mp3)</i>
 </div>
 <h3>Task 1 — Choose the correct option</h3>
 <ol>
-<li>What paradox does the guest identify?<br>a) Cities are crowded, yet people feel isolated<br>b) People avoid each other on purpose<br>c) Loneliness is a rural problem</li>
-<li>What does the guest say about modern architecture?<br>a) It encourages community<br>b) It can isolate residents<br>c) It is irrelevant to loneliness</li>
-<li>What does the guest suggest would help?<br>a) Shared public spaces<br>b) Cheaper housing<br>c) Fewer skyscrapers</li>
-<li>What is the host's response?<br>a) Agreement<br>b) Scepticism<br>c) Indifference</li>
-<li>What example does the guest give?<br>a) Barcelona's superblocks<br>b) Tokyo's capsule hotels<br>c) New York's high-rises</li>
+<li>Why does the curator distinguish neutrality from fairness?<br>a) Because museums can include everything<br>b) Because selection is unavoidable, but decisions should be transparent<br>c) Because museums shouldn't care about fairness</li>
+<li>What limitation of transparency does the historian identify?<br>a) It costs too much money<br>b) It can still reproduce established assumptions<br>c) It makes exhibitions boring</li>
+<li>What did community involvement do in the curator's recent exhibition?<br>a) It made the process slower<br>b) It changed the exhibition substantially<br>c) It caused a lot of arguments</li>
+<li>Why does the visitor representative warn against treating a community as a single voice?<br>a) Because communities don't care about museums<br>b) Because people within the same group may disagree sharply<br>c) Because only experts should decide</li>
+<li>What alternative to neutrality emerges at the end?<br>a) Accountability and openness to challenge<br>b) Complete objectivity<br>c) Removing all controversial items</li>
 </ol>
 <h3>Task 2 — True or False</h3>
 <ol>
-<li>The guest argues urban loneliness is structural. — True / False</li>
-<li>The host fully agrees with the guest. — True / False</li>
-<li>The guest cites Barcelona's superblocks as an example. — True / False</li>
-<li>The guest thinks modern cities encourage community contact. — True / False</li>
-<li>The guest believes the principle can be adapted to different cities. — True / False</li>
+<li>A museum cannot include everything, according to the curator. — True / False</li>
+<li>The historian believes publishing criteria is enough to solve the problem. — True / False</li>
+<li>Local groups were involved from the planning stage. — True / False</li>
+<li>The aim should be to replace one official narrative with another. — True / False</li>
+<li>Institutions should avoid admitting when evidence is incomplete. — True / False</li>
 </ol>
 <details>
 <summary>📄 Show transcript</summary>
-<p><b>Host:</b> Loneliness is often framed as an individual problem. You argue it's structural.</p>
-<p><b>Guest:</b> Precisely. Cities are the greatest concentration of human beings in history, yet an astonishing proportion of urban residents report chronic loneliness. That's the paradox. The infrastructure we've built — high-rise apartments, private transport, anonymous commercial spaces — actively discourages casual contact.</p>
-<p><b>Host:</b> But isn't that a romanticisation of the past? Villages had their own forms of isolation.</p>
-<p><b>Guest:</b> I'd push back on that. It's not about romanticising anything. It's about asking what kinds of environments make community possible. Barcelona's superblocks — where traffic is restricted and streets are reclaimed for pedestrians — have measurably strengthened neighbourhood ties. That's not nostalgia, it's urban design.</p>
-<p><b>Host:</b> And do you think that's transferable?</p>
-<p><b>Guest:</b> The principle is. The specific interventions have to be adapted to each city. But the underlying logic — that shared public space creates opportunities for unplanned interaction — is universal.</p>
+<p><b>Moderator:</b> Museums and galleries increasingly face questions about whose stories they tell. Can a cultural institution ever be neutral?</p>
+<p><b>Curator:</b> I would distinguish neutrality from fairness. A museum cannot include everything. Decisions about acquisitions, labels and exhibitions inevitably involve selection. The important thing is to make those decisions transparent and to acknowledge perspectives that have historically been overlooked.</p>
+<p><b>Historian:</b> I agree, although transparency alone is insufficient. Institutions can publish their criteria and still reproduce established assumptions. The deeper issue is who has the authority to define what counts as significant. Consultation with communities is valuable, but it should not become a symbolic exercise in which decisions have already been made.</p>
+<p><b>Curator:</b> That's a fair criticism. In our recent exhibition, we involved local groups from the planning stage and gave them opportunities to challenge the wording of the interpretative material. It changed the exhibition substantially.</p>
+<p><b>Visitor representative:</b> I welcome that approach, but I would caution against assuming that a community speaks with one voice. People within the same group may disagree sharply about how an object or event should be presented.</p>
+<p><b>Historian:</b> Exactly. The aim should not be to replace one official narrative with another. It should be to create space for informed disagreement, supported by evidence.</p>
+<p><b>Moderator:</b> So perhaps neutrality is less useful as an ideal than accountability: explaining choices and remaining open to challenge.</p>
+<p><b>Visitor representative:</b> There is also a practical question about access. Even when an exhibition includes several perspectives, the language may assume that visitors already know the relevant historical background. Institutions should consider who can understand the material and whose experiences are treated as the default.</p>
+<p><b>Curator:</b> That's important. We have started testing exhibition texts with visitors who have different levels of subject knowledge. The aim is not to remove complexity, but to explain it without assuming specialist knowledge.</p>
+<p><b>Historian:</b> And institutions should be prepared to say when evidence is incomplete. A label that presents uncertainty honestly can be more informative than one that offers a neat conclusion simply because the display needs a concise message.</p>
+<p><b>Moderator:</b> It seems that accountability involves not only who is represented, but also how knowledge is communicated and how uncertainty is handled.</p>
 </details>
 <details>
 <summary>✅ Show answers</summary>
-<p><b>Task 1:</b> 1-a, 2-b, 3-a, 4-b, 5-a</p>
+<p><b>Task 1:</b> 1-b, 2-b, 3-b, 4-b, 5-a</p>
+<p><b>Task 2:</b> 1-T, 2-F, 3-T, 4-F, 5-F</p>
+</details>` },
+{ id: 4307, level: "C1", category: "listening", topic: "listening-research-presentation", title: "02. Research Presentation and Questions", content: `<div class="audio-placeholder" data-audio="listening/c1/c1-research-presentation.mp3">
+  🔊 <i>Аудио: (listening/c1/c1-research-presentation.mp3)</i>
+</div>
+<h3>Task 1 — Choose the correct option</h3>
+<ol>
+<li>What relationship did the study identify?<br>a) Flexibility causes higher retention<br>b) A positive association between flexibility and intention to remain<br>c) Flexible workers earn more money</li>
+<li>Why does the presenter avoid making a causal claim?<br>a) The study is observational<br>b) The sample was too small<br>c) The data was lost</li>
+<li>In which sectors was the association strongest?<br>a) Retail<br>b) Manufacturing<br>c) Professional services</li>
+<li>What limitation affected the longitudinal group?<br>a) It was too large<br>b) It was less diverse than the original sample<br>c) It was conducted online</li>
+<li>What misinterpretation does the presenter warn against?<br>a) That flexibility can replace fair pay or good management<br>b) That employees don't want flexibility<br>c) That managers are always supportive</li>
+</ol>
+<h3>Task 2 — True or False</h3>
+<ol>
+<li>The study surveyed 1,200 employees across four sectors. — True / False</li>
+<li>The presenter claims a direct causal relationship. — True / False</li>
+<li>The association was weaker in roles requiring a fixed physical presence. — True / False</li>
+<li>Qualitative interviews will be part of the follow-up study. — True / False</li>
+<li>For all employees, flexibility means the same thing. — True / False</li>
+</ol>
+<details>
+<summary>📄 Show transcript</summary>
+<p><b>Presenter:</b> Our study examined whether flexible working arrangements influence employee retention. We surveyed 1,200 employees across four sectors and followed a smaller group over eighteen months. The results indicate a positive association between perceived flexibility and intention to remain with an employer.</p>
+<p><b>Questioner 1:</b> Can you establish that flexibility causes higher retention, rather than simply being more common in organisations that already have better management?</p>
+<p><b>Presenter:</b> Not conclusively. We controlled for several organisational factors, but the design was observational. It would be inappropriate to claim a direct causal relationship.</p>
+<p><b>Questioner 2:</b> Did the results differ between sectors?</p>
+<p><b>Presenter:</b> Yes. The association was strongest in professional services and weaker in roles requiring a fixed physical presence. However, even in those sectors, employees valued predictable scheduling and some control over shift patterns.</p>
+<p><b>Questioner 1:</b> How representative was the smaller longitudinal group?</p>
+<p><b>Presenter:</b> It was less diverse than the original sample, which is an important limitation. We are planning a follow-up study with a broader recruitment strategy.</p>
+<p><b>Questioner 2:</b> Could there be a risk that employers interpret the findings as evidence that flexibility can compensate for low pay?</p>
+<p><b>Presenter:</b> That would be a serious misinterpretation. Our findings suggest that flexibility is one factor among several. They do not imply that it can substitute for fair compensation, manageable workloads or good management.</p>
+<p><b>Questioner 3:</b> Did you examine whether employees who reported greater flexibility also had more supportive managers?</p>
+<p><b>Presenter:</b> We included perceived managerial support as a control variable, and the association remained, although it became somewhat smaller. That suggests flexibility may have an independent relationship with retention, but it does not eliminate the possibility of unmeasured factors.</p>
+<p><b>Questioner 3:</b> Would qualitative interviews add anything to the next stage?</p>
+<p><b>Presenter:</b> I think they would. Survey responses tell us how common certain views are, but interviews could help explain why employees interpret the same arrangement differently. For some, flexibility means autonomy; for others, it may mean being expected to remain available outside normal hours.</p>
+<p><b>Questioner 2:</b> So the term itself may conceal quite different working experiences?</p>
+<p><b>Presenter:</b> Exactly. We need to distinguish genuine control over working time from the simple relocation of work into private life. That distinction will be central to the follow-up study.</p>
+</details>
+<details>
+<summary>✅ Show answers</summary>
+<p><b>Task 1:</b> 1-b, 2-a, 3-c, 4-b, 5-a</p>
+<p><b>Task 2:</b> 1-T, 2-F, 3-T, 4-T, 5-F</p>
+</details>` },
+{ id: 4308, level: "C1", category: "listening", topic: "listening-measuring-happiness", title: "01. The Problem of Measuring Happiness", content: `<div class="audio-placeholder" data-audio="listening/c1/c1-measuring-happiness.mp3">
+  🔊 <i>Аудио: (listening/c1/c1-measuring-happiness.mp3)</i>
+</div>
+<h3>Task 1 — Choose the correct option</h3>
+<ol>
+<li>Why are economic indicators insufficient according to the lecturer?<br>a) They are too expensive to calculate<br>b) They don't capture whether people are satisfied with their lives<br>c) They are always accurate</li>
+<li>What can influence a person's response in a happiness survey?<br>a) Temporary circumstances and question phrasing<br>b) The weather on that day<br>c) Their political views</li>
+<li>What distinction does the lecturer make?<br>a) Between pleasure and well-being<br>b) Between rich and poor<br>c) Between young and old</li>
+<li>Why is creating a single indicator difficult?<br>a) Because of the many dimensions involved<br>b) Because people don't want to be measured<br>c) Because governments hide the data</li>
+<li>Why does the lecturer describe the issue as "normative"?<br>a) It involves deciding what kind of human flourishing institutions should support<br>b) It is purely statistical<br>c) It is based on international law</li>
+</ol>
+<h3>Task 2 — True or False</h3>
+<ol>
+<li>Governments traditionally use GDP to evaluate success. — True / False</li>
+<li>A person facing material hardship can never report satisfaction with their life. — True / False</li>
+<li>Policies that cause short-term inconvenience might improve long-term quality of life. — True / False</li>
+<li>The central challenge is only about measuring happiness more accurately. — True / False</li>
+<li>The issue of measuring happiness is ultimately statistical, not normative. — True / False</li>
+</ol>
+<details>
+<summary>📄 Show transcript</summary>
+<p><b>Lecturer:</b> Governments have traditionally evaluated national success through economic indicators such as gross domestic product, employment rates and productivity. These measures are useful, but they tell us relatively little about whether people are actually satisfied with their lives.</p>
+<p>This has led to growing interest in the measurement of subjective well-being. Surveys may ask individuals to assess their life satisfaction, describe their emotional experiences or evaluate their sense of purpose. At first glance, the approach seems straightforward: if we want to know whether people are happy, why not ask them?</p>
+<p>The difficulty lies in interpretation. A person's response may be influenced by temporary circumstances, cultural expectations or the way a question is phrased. Someone experiencing a difficult week may evaluate their entire life negatively, whereas another person may report satisfaction despite facing significant material hardship.</p>
+<p>There is also a distinction between pleasure and well-being. A society might maximise short-term enjoyment while neglecting social trust, meaningful relationships or opportunities for personal development. Conversely, policies that initially cause inconvenience may improve long-term quality of life.</p>
+<p>Some researchers therefore advocate a broader framework incorporating health, education, environmental conditions, social connection and individual autonomy. Yet the more dimensions we include, the harder it becomes to construct a single indicator that is both meaningful and comparable.</p>
+<p>The central challenge is not simply to measure happiness more accurately. It is to decide what kind of human flourishing public institutions should seek to support. That is ultimately a normative question, not merely a statistical one.</p>
+</details>
+<details>
+<summary>✅ Show answers</summary>
+<p><b>Task 1:</b> 1-b, 2-a, 3-a, 4-a, 5-a</p>
+<p><b>Task 2:</b> 1-T, 2-F, 3-T, 4-F, 5-F</p>
+</details>` },
+{ id: 4309, level: "C1", category: "listening", topic: "listening-scientific-publishing", title: "02. The Future of Scientific Publishing", content: `<div class="audio-placeholder" data-audio="listening/c1/c1-scientific-publishing.mp3">
+  🔊 <i>Аудио: (listening/c1/c1-scientific-publishing.mp3)</i>
+</div>
+<h3>Task 1 — Choose the correct option</h3>
+<ol>
+<li>What contradiction does the editor identify in publicly funded research?<br>a) Taxpayers pay twice: to fund research and to read it<br>b) Scientists are paid too much<br>c) Journals publish too many articles</li>
+<li>Why might open access still create inequality?<br>a) Researchers with limited funding can't afford publication fees<br>b) Readers don't have internet<br>c) It only publishes low-quality research</li>
+<li>What is an issue with peer review?<br>a) It is always completely objective<br>b) It is slow and far from infallible<br>c) It is too cheap</li>
+<li>What risk is associated with preprints?<br>a) They are too expensive<br>b) Readers may mistake preliminary results for fully reviewed research<br>c) They slow down scientific discussion</li>
+<li>What does scientific communication ultimately require?<br>a) Transparent methods and accountable editorial practices<br>b) Faster publication above all else<br>c) Strict government control</li>
+</ol>
+<h3>Task 2 — True or False</h3>
+<ol>
+<li>Online journals have accelerated the circulation of research. — True / False</li>
+<li>Open access guarantees fairness for both readers and authors. — True / False</li>
+<li>Reviewers may overlook methodological weaknesses. — True / False</li>
+<li>Preprints make findings available earlier. — True / False</li>
+<li>Clear signals about the evidential status of papers are necessary. — True / False</li>
+</ol>
+<details>
+<summary>📄 Show transcript</summary>
+<p><b>Host:</b> Academic publishing has undergone considerable change over the past two decades. Online journals have accelerated the circulation of research, while open-access initiatives have challenged the traditional subscription model. Nevertheless, the system remains controversial.</p>
+<p><b>Research editor:</b> One of the central tensions concerns access. Much publicly funded research is published in journals that require expensive subscriptions. This creates an uncomfortable situation in which taxpayers may effectively pay twice: first to support the research and then to access its results.</p>
+<p><b>Host:</b> Open access is often presented as the obvious solution. Is it?</p>
+<p><b>Editor:</b> It addresses one problem but can introduce another. Some journals charge authors substantial publication fees. Researchers at wealthy institutions may be able to afford them, whereas scholars with limited funding can find themselves excluded. Access for readers does not automatically guarantee fairness for authors.</p>
+<p><b>Host:</b> What about peer review?</p>
+<p><b>Editor:</b> It remains an important quality-control mechanism, but it is far from infallible. Reviewers may disagree, overlook methodological weaknesses or be influenced by professional relationships. The process can also be slow, which is problematic in rapidly developing fields.</p>
+<p><b>Host:</b> Some researchers are experimenting with publishing preprints before formal review.</p>
+<p><b>Editor:</b> Preprints can accelerate discussion and make findings available earlier. However, readers must distinguish preliminary results from research that has undergone formal evaluation. The danger is not publication speed itself, but the disappearance of clear signals about evidential status.</p>
+<p>Ultimately, scientific communication requires more than a platform for distributing papers. It requires transparent methods, accountable editorial practices and a culture in which criticism is treated as an essential part of knowledge production.</p>
+</details>
+<details>
+<summary>✅ Show answers</summary>
+<p><b>Task 1:</b> 1-a, 2-a, 3-b, 4-b, 5-a</p>
+<p><b>Task 2:</b> 1-T, 2-F, 3-T, 4-T, 5-T</p>
+</details>` },
+{ id: 4310, level: "C1", category: "listening", topic: "listening-architecture-climate", title: "03. Architecture and the Climate Crisis", content: `<div class="audio-placeholder" data-audio="listening/c1/c1-architecture-climate.mp3">
+  🔊 <i>Аудио: (listening/c1/c1-architecture-climate.mp3)</i>
+</div>
+<h3>Task 1 — Choose the correct option</h3>
+<ol>
+<li>When should environmental performance be considered in the design process?<br>a) At the very end<br>b) From the earliest stages<br>c) After the building is finished</li>
+<li>Why can a building with green technologies still be environmentally problematic?<br>a) It may require large quantities of concrete and steel<br>b) It might be too small<br>c) The solar panels might be black</li>
+<li>Why might adapting an older building be better than replacing it?<br>a) It is always cheaper<br>b) Demolition generates waste and requires new materials<br>c) Old buildings are more beautiful</li>
+<li>Does designing passive design strategies always make buildings more expensive?<br>a) Yes, always<br>b) No, some can reduce long-term costs without sophisticated equipment<br>c) Only if they include solar panels</li>
+<li>What shift in thinking is most important according to the architect?<br>a) Sustainability must shape core decisions, not be an add-on<br>b) Buildings should be built as fast as possible<br>c) We should stop building new houses</li>
+</ol>
+<h3>Task 2 — True or False</h3>
+<ol>
+<li>Buildings are responsible for a substantial share of global energy consumption. — True / False</li>
+<li>The conventional approach was to address energy efficiency first. — True / False</li>
+<li>Carefully positioned windows can reduce the need for artificial lighting. — True / False</li>
+<li>Green roofs always make a building completely sustainable. — True / False</li>
+<li>We need to assess the entire life cycle of a building. — True / False</li>
+</ol>
+<details>
+<summary>📄 Show transcript</summary>
+<p><b>Presenter:</b> Buildings are responsible for a substantial share of global energy consumption. Consequently, architects and urban planners are increasingly expected to consider environmental performance alongside appearance, cost and functionality.</p>
+<p><b>Architect:</b> The conventional approach has often been to design buildings first and address energy efficiency afterwards. That is changing. We now try to consider orientation, natural ventilation, daylight and the local climate from the earliest stages of a project.</p>
+<p><b>Presenter:</b> Does this necessarily make buildings more expensive?</p>
+<p><b>Architect:</b> Not always. Some passive design strategies can reduce long-term operating costs without requiring sophisticated equipment. For example, carefully positioned windows and shading devices can reduce the need for artificial lighting and mechanical cooling. However, certain materials and technologies do involve higher initial costs.</p>
+<p><b>Presenter:</b> There is also criticism of the term sustainable architecture. Is it sometimes used too loosely?</p>
+<p><b>Architect:</b> Absolutely. A building may have solar panels and a green roof while still requiring enormous quantities of concrete and steel. We need to assess its entire life cycle, including the extraction of raw materials, construction, maintenance and eventual demolition.</p>
+<p><b>Presenter:</b> What about older buildings? Should they be replaced with more efficient ones?</p>
+<p><b>Architect:</b> That is not necessarily the best option. Demolition itself generates waste and requires new materials. In many cases, adapting an existing structure can be environmentally preferable, provided that it can be made safe and functional.</p>
+<p>The most important shift is conceptual: sustainability should not be treated as a decorative feature or a technical add-on. It must shape the decisions that determine what is built, where it is built and how long it is expected to serve its community.</p>
+</details>
+<details>
+<summary>✅ Show answers</summary>
+<p><b>Task 1:</b> 1-b, 2-a, 3-b, 4-b, 5-a</p>
 <p><b>Task 2:</b> 1-T, 2-F, 3-T, 4-F, 5-T</p>
 </details>` },
-{ id: 4307, level: "C1", category: "listening", topic: "listening-homework-debate", title: "02. Debate on Homework — Дебаты о домашних заданиях", content: `<div class="audio-placeholder" data-audio="listening/c1/c1-homework-debate.mp3">
-  🔊 <i>Аудио: (listening/c1/c1-homework-debate.mp3)</i>
+{ id: 4311, level: "C1", category: "listening", topic: "listening-economics-attention", title: "04. The Economics of Attention", content: `<div class="audio-placeholder" data-audio="listening/c1/c1-economics-attention.mp3">
+  🔊 <i>Аудио: (listening/c1/c1-economics-attention.mp3)</i>
 </div>
 <h3>Task 1 — Choose the correct option</h3>
 <ol>
-<li>What is the first speaker's position?<br>a) Homework is essential<br>b) Homework is largely counterproductive<br>c) Homework should be doubled</li>
-<li>What evidence does the first speaker cite?<br>a) Studies showing no clear benefit for younger pupils<br>b) Economic data<br>c) Parent surveys</li>
-<li>What does the second speaker argue?<br>a) Homework should be abolished completely<br>b) Meaningful assignments build independence<br>c) Students should choose their own homework</li>
-<li>What compromise is proposed?<br>a) A complete ban<br>b) Fewer, more meaningful assignments<br>c) Only weekend homework</li>
-<li>What do both agree on?<br>a) That homework is useless<br>b) That the quality of homework matters<br>c) That teachers assign too little</li>
+<li>Why does the speaker distinguish engagement from value?<br>a) Because spending time on content doesn't necessarily produce knowledge or satisfaction<br>b) Because value is only about money<br>c) Because engagement is always bad</li>
+<li>How can recommendation systems narrow users' experiences?<br>a) They block all new information<br>b) They prioritise content that produces further interaction, potentially showing similar material<br>c) They only show old videos</li>
+<li>What does the speaker say about digital platforms' business models?<br>a) They depend on advertising revenue, incentivising them to maximise engagement<br>b) They are completely free to run<br>c) They only care about user well-being</li>
+<li>What does the speaker suggest as a useful response?<br>a) Reforming platform incentives and giving users meaningful control<br>b) Completely abandoning technology<br>c) Blaming users for their lack of willpower</li>
+<li>What question does the speaker ask at the end?<br>a) Whether the attention we give serves purposes we would endorse<br>b) Whether technology is evil<br>c) Whether we should ban social media</li>
 </ol>
 <h3>Task 2 — True or False</h3>
 <ol>
-<li>The first speaker argues homework is counterproductive for primary children. — True / False</li>
-<li>The first speaker wants to abolish homework for all ages. — True / False</li>
-<li>The second speaker agrees that quantity matters. — True / False</li>
-<li>Both speakers think quality matters. — True / False</li>
-<li>The second speaker wants to triple homework. — True / False</li>
+<li>Attention has become a valuable resource in the digital economy. — True / False</li>
+<li>Content that provokes an immediate emotional response often receives disproportionate visibility. — True / False</li>
+<li>Users are completely passive recipients of digital influence. — True / False</li>
+<li>The relationship between platform design and individual agency is simple. — True / False</li>
+<li>Developing attention-management skills is equally important. — True / False</li>
 </ol>
 <details>
 <summary>📄 Show transcript</summary>
-<p><b>Debater 1:</b> My position is straightforward: for primary-school children, homework is largely counterproductive. The research is fairly consistent — there's no clear academic benefit, and there's often a real cost in terms of free play, family time and, frankly, stress.</p>
-<p><b>Debater 2:</b> I understand the concern, but I think we're conflating quantity with quality. Yes, twenty maths problems every night is unhelpful. But a single thoughtful assignment — reading a chapter, preparing a question — can build independence and consolidate learning.</p>
-<p><b>Debater 1:</b> I'd agree that quality matters enormously. My objection is to the ritual, the assumption that more is better. If homework is going to exist at all, it should be limited, meaningful and never a punishment.</p>
-<p><b>Debater 2:</b> On that, we're aligned. The problem isn't homework per se, it's the way it's designed and the way it's assessed.</p>
+<p><b>Speaker:</b> In the digital economy, attention has become a valuable resource. Platforms compete not merely to provide information or entertainment, but to occupy as much of a user's time as possible. Their business models often depend on advertising revenue, which creates an incentive to maximise engagement.</p>
+<p>The difficulty is that engagement is not synonymous with value. A person may spend an hour watching short videos without feeling that the time was particularly rewarding. Another may spend twenty minutes reading a demanding article and emerge with a deeper understanding of an issue. Both activities generate attention, but their consequences differ.</p>
+<p>Recommendation systems complicate the picture. They identify patterns in user behaviour and select content likely to produce further interaction. This can make digital services convenient, but it may also narrow the range of material people encounter. Content that provokes an immediate emotional response can receive disproportionate visibility, regardless of its accuracy or broader significance.</p>
+<p>It would be simplistic, however, to blame technology alone. Users are not passive recipients of digital influence. They make choices, develop habits and sometimes deliberately seek distraction. The relationship between platform design and individual agency is therefore more complicated than a simple opposition between manipulation and freedom.</p>
+<p>A more useful response might involve changing the incentives under which platforms operate, improving transparency and giving users meaningful control over recommendation settings. Equally important is developing the ability to manage attention deliberately.</p>
+<p>The question is not whether digital technology should capture our attention. It is whether the attention we give it serves purposes we would endorse on reflection.</p>
 </details>
 <details>
 <summary>✅ Show answers</summary>
-<p><b>Task 1:</b> 1-b, 2-a, 3-b, 4-b, 5-b</p>
-<p><b>Task 2:</b> 1-T, 2-F, 3-T, 4-T, 5-F</p>
+<p><b>Task 1:</b> 1-a, 2-b, 3-a, 4-a, 5-a</p>
+<p><b>Task 2:</b> 1-T, 2-T, 3-F, 4-F, 5-T</p>
 </details>` },
-{ id: 4308, level: "C1", category: "listening", topic: "listening-intellectual-property", title: "03. Intellectual Property — Интеллектуальная собственность", content: `<div class="audio-placeholder" data-audio="listening/c1/c1-intellectual-property.mp3">
-  🔊 <i>Аудио: будет добавлено (listening/c1-intellectual-property.mp3)</i>
+{ id: 4312, level: "C1", category: "listening", topic: "listening-historical-archives", title: "05. Why Historical Archives Matter", content: `<div class="audio-placeholder" data-audio="listening/c1/c1-historical-archives.mp3">
+  🔊 <i>Аудио: (listening/c1/c1-historical-archives.mp3)</i>
 </div>
 <h3>Task 1 — Choose the correct option</h3>
 <ol>
-<li>What does the first speaker argue about current IP law?<br>a) It protects creators well<br>b) It has become excessively restrictive<br>c) It should be abolished entirely</li>
-<li>What example does the first speaker give?<br>a) Pharmaceuticals and software patents<br>b) Music streaming<br>c) Books</li>
-<li>What does the second speaker argue?<br>a) Creators need protection to survive<br>b) IP law is irrelevant<br>c) Copyright should be unlimited</li>
-<li>What compromise does the first speaker suggest?<br>a) A two-tier system<br>b) Shorter, renewable terms<br>c) No copyright at all</li>
-<li>What does the second speaker concede?<br>a) That copyright terms may be too long<br>b) That creators earn too much<br>c) That all IP should be abolished</li>
+<li>Why are archives not complete records of the past?<br>a) Documents survive unevenly due to deliberate choices, neglect, or accident<br>b) Historians lost them<br>c) Nobody wrote anything down</li>
+<li>How can historians investigate underrepresented experiences?<br>a) By comparing official records with oral histories, photographs, and diaries<br>b) By making up stories<br>c) By only reading government reports</li>
+<li>Why does digitisation not automatically remove archival bias?<br>a) It is too expensive<br>b) If only certain documents were preserved, the online archive reproduces the same omissions<br>c) Digital files get deleted easily</li>
+<li>What does silence sometimes reveal?<br>a) The limits of the institutions that produced the records<br>b) That nothing happened<br>c) That people were happy</li>
+<li>What responsibility do archivists have?<br>a) To explain how collections were formed and make policies transparent<br>b) To hide controversial documents<br>c) To only preserve digital files</li>
 </ol>
 <h3>Task 2 — True or False</h3>
 <ol>
-<li>The first speaker wants to abolish IP law entirely. — True / False</li>
-<li>The first speaker cites pharmaceuticals and software patents as examples. — True / False</li>
-<li>The second speaker argues that strong IP protection is necessary for creators. — True / False</li>
-<li>The first speaker proposes shorter, renewable terms. — True / False</li>
-<li>The second speaker completely rejects any reform. — True / False</li>
+<li>Archives actively shape the way societies understand their past. — True / False</li>
+<li>Every document ever written has survived in the archive. — True / False</li>
+<li>Government records and personal letters survive in equal proportions. — True / False</li>
+<li>Digitisation makes searching large collections easier. — True / False</li>
+<li>An archive should pretend to offer an unquestionable version of history. — True / False</li>
 </ol>
 <details>
 <summary>📄 Show transcript</summary>
-<p><b>First speaker:</b> My argument is that intellectual property law, as it currently stands, has drifted far from its original purpose. It was meant to incentivise creativity, but today it functions largely as a tool for entrenching market power. Consider pharmaceuticals and software patents: the terms are so long that innovation is actively stifled.</p>
-<p><b>Second speaker:</b> I'd push back on that. Without strong protection, creators — writers, musicians, small studios — simply cannot survive. The market rewards those who can afford to give their work away.</p>
-<p><b>First speaker:</b> I'm not suggesting abolition. I'm suggesting reform. Shorter terms, renewable in exchange for genuine use, and broader exemptions for education and research.</p>
-<p><b>Second speaker:</b> I'd accept that the terms may be excessive in some areas. But we should be careful — every exception you carve out is a hole through which creators fall.</p>
+<p><b>Interviewer:</b> Historical archives are sometimes perceived as passive collections of old documents. Yet archivists increasingly argue that archives actively shape the way societies understand their past. Could you explain?</p>
+<p><b>Archivist:</b> Certainly. An archive is never a complete record of everything that happened. Documents survive for particular reasons: some were deliberately preserved, others were considered important by institutions, and many disappeared through neglect, destruction or simple accident.</p>
+<p><b>Interviewer:</b> Does that mean archives are biased?</p>
+<p><b>Archivist:</b> Not necessarily in the sense that every document is unreliable. Rather, the collection itself reflects historical decisions about what was worth keeping. Government records, business correspondence and personal letters may survive in very different proportions. The experiences of groups with little institutional power are often underrepresented.</p>
+<p><b>Interviewer:</b> How do historians deal with these gaps?</p>
+<p><b>Archivist:</b> They compare different kinds of evidence. A government report might be examined alongside newspapers, oral histories, photographs or private diaries. Researchers also pay attention to what is absent. Silence can sometimes reveal the limits of the institutions that produced the records.</p>
+<p><b>Interviewer:</b> Does digitisation solve the problem?</p>
+<p><b>Archivist:</b> It improves access and makes it easier to search large collections, but it does not automatically correct historical imbalance. If only certain documents were preserved or digitised, the resulting online archive may reproduce the same omissions in a more convenient form.</p>
+<p><b>Interviewer:</b> What responsibility do archivists have?</p>
+<p><b>Archivist:</b> We must preserve material carefully, explain how collections were formed and make our selection policies transparent. An archive should not pretend to offer an unquestionable version of history. It should provide evidence that allows different interpretations to be examined critically.</p>
 </details>
 <details>
 <summary>✅ Show answers</summary>
-<p><b>Task 1:</b> 1-b, 2-a, 3-a, 4-b, 5-a</p>
-<p><b>Task 2:</b> 1-F, 2-T, 3-T, 4-T, 5-F</p>
-</details>` },
-{ id: 4309, level: "C1", category: "listening", topic: "listening-conference-qa", title: "04. Conference Q&A — Вопросы на конференции", content: `<div class="audio-placeholder" data-audio="listening/c1/c1-conference-qa.mp3">
-  🔊 <i>Аудио: (listening/c1/c1-conference-qa.mp3)</i>
+<p><b>Task 1:</b> 1-a, 2-a, 3-b, 4-a, 5-a</p>
+<p><b>Task 2:</b> 1-T, 2-F, 3-F, 4-T, 5-F</p>
+</details>`},
+{ id: 5306, level: "C2", category: "listening", topic: "listening-privacy-collective", title: "03. Round Table: Is Privacy a Collective Good?", content: `<div class="audio-placeholder" data-audio="listening/c2/c2-privacy-collective.mp3">
+  🔊 <i>Аудио: (listening/c2/c2-privacy-collective.mp3)</i>
 </div>
 <h3>Task 1 — Choose the correct option</h3>
 <ol>
-<li>What was the presenter's main claim?<br>a) The data clearly support the hypothesis<br>b) The data are inconclusive<br>c) The data are irrelevant</li>
-<li>What was the questioner's main concern?<br>a) The methodology<br>b) The sample size<br>c) The interpretation of results</li>
-<li>What did the presenter concede?<br>a) That the sample was small<br>b) That the analysis may need revising<br>c) That the hypothesis was wrong</li>
-<li>What future work does the presenter propose?<br>a) A larger replication study<br>b) A different methodology<br>c) Ending the project</li>
-<li>What was the tone of the exchange?<br>a) Hostile<br>b) Collegial but rigorous<br>c) Dismissive</li>
+<li>Why does the scholar regard privacy as a collective good?<br>a) It protects personal secrets<br>b) It creates the conditions for people to experiment and dissent<br>c) It helps companies make more money</li>
+<li>What distinction does the technology researcher make?<br>a) All data collection is bad<br>b) Data collection can help if purpose and safeguards are appropriate<br>c) Only the government should collect data</li>
+<li>Why is consent alone considered insufficient by the civil liberties advocate?<br>a) People rarely understand the full implications of consent agreements<br>b) People are too lazy to read them<br>c) Companies don't ask for consent</li>
+<li>How does unequal access affect privacy?<br>a) Rich people have less privacy<br>b) People with fewer resources may be unable to opt out of digital systems<br>c) It doesn't affect privacy at all</li>
+<li>What safeguards are proposed by the technology researcher?<br>a) Banning all data collection<br>b) Independent oversight, limits on retention, and restrictions on secondary use<br>c) Relying only on user consent</li>
 </ol>
 <h3>Task 2 — True or False</h3>
 <ol>
-<li>The presenter claimed the data clearly support the hypothesis. — True / False</li>
-<li>The questioner thought the sample was too small. — True / False</li>
-<li>The presenter completely rejected the criticism. — True / False</li>
-<li>The presenter plans a larger replication study. — True / False</li>
-<li>The exchange was hostile. — True / False</li>
+<li>Surveillance only affects those who have something to hide. — True / False</li>
+<li>Aggregated information can help identify public health trends. — True / False</li>
+<li>Once data is collected, future uses are easy to predict. — True / False</li>
+<li>The host reframes the debate as who sets the terms and who bears the risks. — True / False</li>
+<li>Decisions about surveillance are purely technical, not democratic. — True / False</li>
 </ol>
 <details>
 <summary>📄 Show transcript</summary>
-<p><b>Questioner:</b> Thank you for the presentation. Your claim is that the data clearly support the hypothesis, but I'm not convinced. The sample is small and the confidence intervals overlap considerably.</p>
-<p><b>Presenter:</b> I appreciate the challenge. You're right that the sample is modest, and I should be more cautious in my language. I'd say the data are suggestive, not conclusive.</p>
-<p><b>Questioner:</b> Would you agree that a replication study is warranted before any strong claims are made?</p>
-<p><b>Presenter:</b> Absolutely. In fact, I'm planning a larger study for next year. The methodology will be similar, but with a much broader sample.</p>
-<p><b>Questioner:</b> That's reassuring. I look forward to seeing the results.</p>
+<p><b>Host:</b> Privacy is usually discussed as an individual right. Should we also understand it as a collective good?</p>
+<p><b>Scholar 1:</b> Absolutely. Privacy protects more than personal secrets. It creates the conditions in which people can experiment with ideas, associate with others and dissent without constantly anticipating observation. If surveillance becomes routine, the effect is not confined to those who have something to hide. It can change the behaviour of an entire community.</p>
+<p><b>Technology researcher:</b> I agree with the broader point, but I would resist treating all data collection as equivalent. Aggregated information can help identify public health trends or improve transport planning. The relevant questions concern purpose, proportionality, safeguards and whether individuals have meaningful control.</p>
+<p><b>Civil liberties advocate:</b> Those principles are important, but they can become reassuring language without practical force. People rarely have the time or expertise to understand the full implications of consent agreements. Moreover, once data have been collected and combined, the possibility of future uses may be difficult to predict.</p>
+<p><b>Technology researcher:</b> That's why governance cannot rely on consent alone. Independent oversight, limits on retention and restrictions on secondary use are essential. We should also distinguish between data that are genuinely anonymised and data that can be re-identified when combined with other sources.</p>
+<p><b>Scholar 1:</b> There is another issue: unequal exposure. People with fewer resources may have less ability to opt out of digital systems. They may depend on services that require extensive data disclosure. Privacy, then, is partly a question of power.</p>
+<p><b>Host:</b> So the debate is not simply privacy versus innovation, but about who sets the terms and who bears the risks.</p>
+<p><b>Civil liberties advocate:</b> I would also question whether people can meaningfully consent when refusing a service is not a realistic option. Access to employment, education or public benefits increasingly depends on digital systems. In those circumstances, a consent box may record agreement without demonstrating genuine freedom of choice.</p>
+<p><b>Technology researcher:</b> That is why public services should be held to particularly demanding standards. The collection of data should be limited to what is necessary, and people should have a clear route to challenge inaccurate records. There should also be a distinction between information required to deliver a service and information collected for commercial purposes.</p>
+<p><b>Scholar 1:</b> And the rules need democratic legitimacy. Technical safeguards matter, but decisions about acceptable surveillance are ultimately decisions about the kind of society people are willing to inhabit.</p>
+<p><b>Host:</b> In other words, privacy cannot be protected solely through individual settings. It also depends on institutions, law and collective oversight.</p>
 </details>
 <details>
 <summary>✅ Show answers</summary>
-<p><b>Task 1:</b> 1-a, 2-b, 3-b, 4-a, 5-b</p>
-<p><b>Task 2:</b> 1-T, 2-T, 3-F, 4-T, 5-F</p>
+<p><b>Task 1:</b> 1-b, 2-b, 3-a, 4-b, 5-b</p>
+<p><b>Task 2:</b> 1-F, 2-T, 3-F, 4-T, 5-F</p>
 </details>` },
-{ id: 4310, level: "C1", category: "listening", topic: "listening-linguistic-relativity", title: "05. Linguistic Relativity — Лингвистическая относительность", content: `<div class="audio-placeholder" data-audio="listening/c1/c1-linguistic-relativity.mp3">
-  🔊 <i>Аудио: (listening/c1/c1-linguistic-relativity.mp3)</i>
+{ id: 5307, level: "C2", category: "listening", topic: "listening-persuasive-argument", title: "04. Critical Interview: Persuasive Arguments", content: `<div class="audio-placeholder" data-audio="listening/c2/c2-persuasive-argument.mp3">
+  🔊 <i>Аудио: (listening/c2/c2-persuasive-argument.mp3)</i>
 </div>
 <h3>Task 1 — Choose the correct option</h3>
 <ol>
-<li>What does the speaker discuss?<br>a) The relationship between language and thought<br>b) The history of linguistics<br>c) How to learn new languages</li>
-<li>What is the strong version of the Sapir-Whorf hypothesis?<br>a) Language shapes thought<br>b) Language determines thought<br>c) Language reflects thought</li>
-<li>What does the speaker say about the strong version?<br>a) It is widely accepted<br>b) It is largely discredited<br>c) It is untestable</li>
-<li>What example does the speaker give?<br>a) Colour perception<br>b) Grammar structures<br>c) Time metaphors</li>
-<li>What does the speaker argue about the weaker version?<br>a) It has empirical support<br>b) It is meaningless<br>c) It is political</li>
+<li>Why might strong evidence fail to persuade an audience?<br>a) People are irrational<br>b) The argument may not address the audience's actual concerns<br>c) Evidence is always ignored</li>
+<li>What distinction does the guest make between rhetoric and justification?<br>a) Rhetoric can justify unsupported claims<br>b) Rhetoric communicates sound reasoning but cannot justify unsupported claims<br>c) They are the same thing</li>
+<li>Why is a genuine concession valuable?<br>a) It shows you are weak<br>b) It demonstrates your argument isn't dependent on caricature<br>c) It makes you agree with the opponent</li>
+<li>What can accurately representing an opponent reveal?<br>a) That they are always wrong<br>b) That the disagreement concerns values or priorities rather than facts<br>c) That you have won the argument</li>
+<li>What does the guest mean by "intellectual hospitality"?<br>a) Agreeing with everything the other person says<br>b) Listening seriously to another position while maintaining your own standards<br>c) Inviting the other person to your house</li>
 </ol>
 <h3>Task 2 — True or False</h3>
 <ol>
-<li>The strong version of Sapir-Whorf says language determines thought. — True / False</li>
-<li>The speaker fully endorses the strong version. — True / False</li>
-<li>The speaker mentions colour perception as an example. — True / False</li>
-<li>The speaker argues language imprisons thought. — True / False</li>
-<li>The speaker supports a weaker version of the hypothesis. — True / False</li>
+<li>The guest believes rhetorical skill can turn an unsupported claim into a justified one. — True / False</li>
+<li>Compromise is always possible according to the guest. — True / False</li>
+<li>Sometimes people reject a conclusion because they distrust the institution presenting it. — True / False</li>
+<li>Dialogue requires some shared commitment to standards of reasoning. — True / False</li>
+<li>Intellectual hospitality means surrendering your own standards of judgement. — True / False</li>
 </ol>
 <details>
 <summary>📄 Show transcript</summary>
-<p><b>Speaker:</b> The question of whether language shapes thought is one of the most enduring in linguistics. The strong version of the Sapir-Whorf hypothesis — that language determines thought — is now largely discredited. If it were true, translation would be impossible, and bilingual speakers would inhabit two incompatible mental worlds. Clearly that's not the case.</p>
-<p>But a weaker version is more defensible: language may subtly influence certain cognitive processes. Consider colour perception: some languages have many more colour terms than others, and speakers of those languages tend to distinguish certain shades more quickly. That doesn't mean they see the world differently, but it does suggest that language provides a habitual framework for attention.</p>
-<p>So my argument is not that language imprisons thought, but that it inclines it.</p>
+<p><b>Interviewer:</b> You have argued that a persuasive argument is not necessarily the one with the strongest evidence. That sounds counterintuitive.</p>
+<p><b>Guest:</b> It depends on what we mean by persuasive. Evidence matters, of course, but arguments are received by people who bring prior beliefs, expectations and emotional commitments. A technically impeccable case may fail if it does not address the audience's actual concerns.</p>
+<p><b>Interviewer:</b> Are you suggesting that rhetoric can compensate for weak evidence?</p>
+<p><b>Guest:</b> No. That would be a dangerous conclusion. Rhetorical skill can make a sound argument intelligible and memorable, but it cannot turn an unsupported claim into a justified one. My point is that reasoning has a communicative dimension. We should not confuse logical validity with successful persuasion, nor should we assume that persuasion is automatically evidence of validity.</p>
+<p><b>Interviewer:</b> What role does acknowledging an opposing view play?</p>
+<p><b>Guest:</b> A substantial one, provided the concession is genuine. If you represent an opponent's position in its strongest plausible form, you demonstrate that your argument is not dependent on caricature. You may also discover that the disagreement concerns values or priorities rather than facts.</p>
+<p><b>Interviewer:</b> Does that make compromise inevitable?</p>
+<p><b>Guest:</b> Not at all. Some disagreements are irreducible. But even where compromise is impossible, accurate representation matters. It allows disagreement to become more precise. Instead of saying that the other side is irrational, you can identify the premise you reject and explain why.</p>
+<p><b>Interviewer:</b> So persuasion is partly an exercise in intellectual hospitality?</p>
+<p><b>Guest:</b> That's one way of putting it. You make room for the other person's reasoning without surrendering your own standards of judgement.</p>
+<p><b>Interviewer:</b> How should a speaker respond when an audience appears unwilling to consider evidence?</p>
+<p><b>Guest:</b> First, by resisting the temptation to interpret disagreement as stupidity or bad faith. Sometimes people reject a conclusion because the evidence is unfamiliar; sometimes because they distrust the institution presenting it; and sometimes because accepting it would require them to reconsider an important part of their identity. Those situations call for different responses.</p>
+<p><b>Interviewer:</b> Is there a point at which continued discussion becomes pointless?</p>
+<p><b>Guest:</b> Certainly. Dialogue requires some shared commitment to standards of reasoning. If one participant refuses to distinguish evidence from assertion, or changes the criteria whenever a claim is challenged, the conversation may cease to be productive. But that judgement should come after a genuine attempt to understand the disagreement, not before it.</p>
+<p><b>Interviewer:</b> So intellectual hospitality has limits?</p>
+<p><b>Guest:</b> It does. Hospitality is not submission. It means taking another person's reasoning seriously enough to examine it accurately, while retaining the right to reject it when it fails to meet defensible standards.</p>
 </details>
 <details>
 <summary>✅ Show answers</summary>
-<p><b>Task 1:</b> 1-a, 2-b, 3-b, 4-a, 5-a</p>
-<p><b>Task 2:</b> 1-T, 2-F, 3-T, 4-F, 5-T</p>
+<p><b>Task 1:</b> 1-b, 2-b, 3-b, 4-b, 5-b</p>
+<p><b>Task 2:</b> 1-F, 2-F, 3-T, 4-T, 5-F</p>
 </details>` },
-{ id: 5306, level: "C2", category: "listening", topic: "listening-poststructuralism", title: "01. A Poststructuralism Dialogue — Диалог о постструктурализме", content: `<div class="audio-placeholder" data-audio="listening/c2/c2-poststructuralism.mp3">
-  🔊 <i>Аудио: (listening/c2/c2-poststructuralism.mp3)</i>
+{ id: 5308, level: "C2", category: "listening", topic: "listening-limits-translation", title: "05. The Limits of Translation", content: `<div class="audio-placeholder" data-audio="listening/c2/c2-limits-of-translation.mp3">
+  🔊 <i>Аудио: (listening/c2/c2-limits-of-translation.mp3)</i>
 </div>
 <h3>Task 1 — Choose the correct option</h3>
 <ol>
-<li>What does Alice object to?<br>a) The obscurity of poststructuralist writing<br>b) The political implications of poststructuralism<br>c) The lack of empirical rigour</li>
-<li>What does Ben defend?<br>a) The difficulty as productive<br>b) The political neutrality of the movement<br>c) The clarity of the style</li>
-<li>What does Alice say about the defence of difficulty?<br>a) It's a convenient excuse<br>b) It's a valid methodological choice<br>c) It's a political stance</li>
-<li>Who does Ben cite as an example?<br>a) Derrida<br>b) Foucault<br>c) Saussure</li>
-<li>What does Ben concede?<br>a) That some writing is genuinely obscurantist<br>b) That poststructuralism is irrelevant<br>c) That clarity is impossible</li>
+<li>What assumption about meaning does the translator challenge?<br>a) That meaning is a detachable object that can be transferred intact<br>b) That meaning is fluid<br>c) That translation is impossible</li>
+<li>How can a translator compensate for an effect that cannot be reproduced directly?<br>a) By using rhythm or preserving ambiguity<br>b) By translating word-for-word<br>c) By giving up on the text</li>
+<li>Why does the translator reject the idea of unlimited freedom?<br>a) Because translations remain answerable to the source text<br>b) Because translators are not creative<br>c) Because publishers forbid it</li>
+<li>What does a translation do?<br>a) It replaces the original<br>b) It makes a different readership encounter the original's complexity<br>c) It is a mere imitation</li>
+<li>What is the most responsible translation?<br>a) The one that conceals the distance between languages<br>b) The one that makes the distance productive<br>c) The one that is the fastest to read</li>
 </ol>
 <h3>Task 2 — True or False</h3>
 <ol>
-<li>Alice objects to the obscurity of poststructuralist writing. — True / False</li>
-<li>Ben argues that difficulty is incidental to the argument. — True / False</li>
-<li>Ben concedes that some writing is genuinely obscurantist. — True / False</li>
-<li>Alice accepts that Foucault is an exception. — True / False</li>
-<li>Alice and Ben completely agree. — True / False</li>
+<li>Language merely labels an independently existing world. — True / False</li>
+<li>A word may carry historical or emotional resonances with no direct counterpart elsewhere. — True / False</li>
+<li>Translation is always a search for one-to-one equivalence. — True / False</li>
+<li>Freedom in translation comes with constraints. — True / False</li>
+<li>The achievement of translation lies in making the encounter identical to the original. — True / False</li>
 </ol>
 <details>
 <summary>📄 Show transcript</summary>
-<p><b>Alice:</b> I have to say, I find the whole poststructuralist project exasperating. The prose is deliberately obscure, and obscurity functions as a shield against criticism. If you can't say clearly what you mean, you can't be shown to be wrong.</p>
-<p><b>Ben:</b> That's a familiar charge, but I think it misses what the writing is trying to do. The difficulty isn't incidental — it's part of the argument. If you're claiming that meaning is unstable, then to write as if it were perfectly stable would contradict your thesis.</p>
-<p><b>Alice:</b> But that's a convenient excuse, isn't it? One could make the same argument about any intellectual work. It doesn't exempt you from the basic obligations of clarity and evidence.</p>
-<p><b>Ben:</b> I'd concede that some writing in this tradition is genuinely obscurantist. There's a difference between difficulty that repays effort and difficulty that conceals the absence of argument. But the best work — Foucault, for instance — is demanding in a way that's justified.</p>
-<p><b>Alice:</b> I'll grant you Foucault. But he's the exception, not the rule.</p>
+<p><b>Interviewer:</b> Translation is often described as the transfer of meaning from one language into another. Yet literary translators frequently insist that this description is inadequate. What, precisely, is lost in the process?</p>
+<p><b>Translator:</b> The difficulty lies in the assumption that meaning is a detachable object, something that can be lifted from one linguistic container and placed intact into another. Language does not merely label an independently existing world. It organises experience through patterns of association, rhythm, register and cultural memory. A word may carry historical or emotional resonances that have no direct counterpart elsewhere.</p>
+<p><b>Interviewer:</b> Does that make certain texts fundamentally untranslatable?</p>
+<p><b>Translator:</b> It depends on what we mean by untranslatable. If we mean that no equivalent expression exists, then almost every text presents difficulties. But translation is not necessarily a search for one-to-one equivalence. It is an attempt to reconstruct a network of effects under different linguistic conditions. Sometimes a translator must compensate for a lost pun through rhythm, or preserve an ambiguity by resisting the temptation to clarify it.</p>
+<p><b>Interviewer:</b> Surely this gives the translator considerable freedom.</p>
+<p><b>Translator:</b> Freedom, yes, but not unlimited licence. A translation remains answerable to the source text, even when fidelity cannot mean literal correspondence. The translator must justify departures, and those justifications are constrained by tone, context, genre and the work's broader structure.</p>
+<p><b>Interviewer:</b> Could a translation therefore be considered a new literary work?</p>
+<p><b>Translator:</b> It is certainly a work in its own right, but one whose existence is relational. It neither replaces the original nor merely imitates it. Its achievement lies in making a different readership encounter something of the original's complexity, while acknowledging that the encounter cannot be identical.</p>
+<p>Perhaps the most responsible translation is not the one that conceals the distance between languages, but the one that makes that distance productive.</p>
 </details>
 <details>
 <summary>✅ Show answers</summary>
-<p><b>Task 1:</b> 1-a, 2-a, 3-a, 4-b, 5-a</p>
-<p><b>Task 2:</b> 1-T, 2-F, 3-T, 4-T, 5-F</p>
+<p><b>Task 1:</b> 1-a, 2-a, 3-a, 4-b, 5-b</p>
+<p><b>Task 2:</b> 1-F, 2-T, 3-F, 4-T, 5-F</p>
 </details>` },
-{ id: 5307, level: "C2", category: "listening", topic: "listening-memory-ethics", title: "02. The Ethics of Memory Editing — Этика редактирования памяти", content: `<div class="audio-placeholder" data-audio="listening/c2/c2-memory-ethics.mp3">
-  🔊 <i>Аудио: (listening/c2/c2-memory-ethics.mp3)</i>
+{ id: 5309, level: "C2", category: "listening", topic: "listening-politics-silence", title: "06. The Politics of Silence", content: `<div class="audio-placeholder" data-audio="listening/c2/c2-politics-of-silence.mp3">
+  🔊 <i>Аудио: (listening/c2/c2-politics-of-silence.mp3)</i>
 </div>
 <h3>Task 1 — Choose the correct option</h3>
 <ol>
-<li>What is the main topic?<br>a) The science of memory<br>b) The ethics of memory editing<br>c) The history of trauma</li>
-<li>What does the first speaker say about memory editing?<br>a) It is purely beneficial<br>b) It raises serious ethical questions<br>c) It should be banned immediately</li>
-<li>What does the second speaker argue?<br>a) Memory editing could reduce suffering<br>b) Memory editing is impossible<br>c) Memory editing is always wrong</li>
-<li>What distinction does the first speaker make?<br>a) Between therapeutic and enhancement uses<br>b) Between past and future memories<br>c) Between voluntary and involuntary memories</li>
-<li>What does the second speaker concede?<br>a) That regulation will be difficult<br>b) That memory editing is impossible<br>c) That the technology should be banned</li>
+<li>Why can low participation be misinterpreted by institutions?<br>a) People are too lazy to attend<br>b) Non-participation may reflect barriers, distrust, or exclusion rather than agreement<br>c) The meetings are too short</li>
+<li>What distinction does the lecturer make between interpreting silence and romanticising it?<br>a) Silence should be understood in context, but not automatically given a noble meaning<br>b) Silence is always resistance<br>c) Silence means people don't care</li>
+<li>What does the lecturer say about "attendance figures"?<br>a) They are the most important metric<br>b) They provide visible evidence, but uncertainty and quiet dissent are harder to register<br>c) They should be abolished</li>
+<li>What does the final question about interpretive authority imply?<br>a) Institutions should not decide the meaning of silence without considering people's circumstances<br>b) People should speak louder<br>c) Democracy is impossible</li>
+<li>What does a genuinely inclusive process require?<br>a) Multiple channels of communication and independent facilitation<br>b) Longer meetings<br>c) Only online voting</li>
 </ol>
 <h3>Task 2 — True or False</h3>
 <ol>
-<li>The discussion is about the ethics of memory editing. — True / False</li>
-<li>The first speaker believes memory editing has no potential benefits. — True / False</li>
-<li>The second speaker argues memory editing could help people with PTSD. — True / False</li>
-<li>The first speaker distinguishes between therapeutic and enhancement uses. — True / False</li>
-<li>The second speaker thinks regulation will be straightforward. — True / False</li>
+<li>Silence always indicates consent. — True / False</li>
+<li>Institutions often mistake the absence of expressed disagreement for agreement. — True / False</li>
+<li>Sometimes people are simply uninterested, which is a valid reason for silence. — True / False</li>
+<li>The lecturer believes we should invent meanings on behalf of silent people. — True / False</li>
+<li>Accessible explanations and opportunities to contribute without public exposure are important. — True / False</li>
 </ol>
 <details>
 <summary>📄 Show transcript</summary>
-<p><b>Moderator:</b> Memory editing — erasing or altering traumatic memories — is no longer science fiction. Is it ethical?</p>
-<p><b>First speaker:</b> The technology is genuinely remarkable, and I don't doubt its therapeutic potential. But we're talking about altering the very substance of personal identity. Our memories are what make us who we are. To edit them, even with the best intentions, is to intervene in something that goes far beyond medicine.</p>
-<p><b>Second speaker:</b> I understand the concern, but let's be clear about what's at stake. For someone with severe PTSD, whose memories are a source of daily torment, memory editing might be the only path back to a tolerable life. Refusing to develop it on abstract grounds seems to me a failure of compassion.</p>
-<p><b>First speaker:</b> I'm not refusing anything. I'm distinguishing two uses. Therapeutic memory editing, carefully regulated and consensually administered, is one thing. Enhancement — erasing painful memories of a bad breakup, say — is another. The line is essential.</p>
-<p><b>Second speaker:</b> On that, I agree. But drawing the line will be far harder than you imply.</p>
+<p><b>Lecturer:</b> Silence is commonly interpreted as the absence of speech, but in political and social contexts it can be considerably more complicated. It may indicate consent, fear, indifference, resistance or an inability to participate. The same outward behaviour can therefore conceal radically different circumstances.</p>
+<p>Consider, for instance, a public consultation in which residents are invited to comment on a proposed development. Officials may interpret a low level of participation as evidence that the community has few objections. Yet silence may result from inaccessible meeting times, technical language, distrust of institutions or the belief that decisions have already been made.</p>
+<p>The problem is epistemic as much as democratic. Institutions frequently mistake the absence of expressed disagreement for the presence of agreement. They treat what is easy to measure as if it were equivalent to what matters. Attendance figures and written submissions provide visible evidence, whereas uncertainty, exhaustion and quiet dissent are harder to register.</p>
+<p>There is, of course, a danger in romanticising silence as a hidden form of resistance. Sometimes people are simply uninterested; sometimes they have no opinion. The task is not to invent meanings on their behalf, but to avoid assigning a single interpretation without examining the conditions under which silence occurs.</p>
+<p>This requires institutions to reconsider how participation is organised. A genuinely inclusive process may need several channels of communication, independent facilitation, accessible explanations and opportunities to contribute without public exposure.</p>
+<p>Ultimately, the politics of silence concerns the distribution of interpretive authority: who gets to decide what an absence means? A democratic institution should be cautious about answering that question for those whose voices it has failed to hear.</p>
 </details>
 <details>
 <summary>✅ Show answers</summary>
-<p><b>Task 1:</b> 1-b, 2-b, 3-a, 4-a, 5-a</p>
-<p><b>Task 2:</b> 1-T, 2-F, 3-T, 4-T, 5-F</p>
+<p><b>Task 1:</b> 1-b, 2-a, 3-b, 4-a, 5-a</p>
+<p><b>Task 2:</b> 1-F, 2-T, 3-T, 4-F, 5-T</p>
 </details>` },
+{ id: 5310, level: "C2", category: "listening", topic: "listening-urban-character", title: "07. Can Cities Preserve Their Character?", content: `<div class="audio-placeholder" data-audio="listening/c2/c2-urban-character.mp3">
+  🔊 <i>Аудио: (listening/c2/c2-urban-character.mp3)</i>
+</div>
+<h3>Task 1 — Choose the correct option</h3>
+<ol>
+<li>How is urban character often treated by policymakers?<br>a) As a social network<br>b) As a visual property<br>c) As an economic asset</li>
+<li>What is meant by preserving a neighbourhood as "scenery"?<br>a) Retaining the appearance while replacing the social and economic life<br>b) Painting the houses<br>c) Building a film set</li>
+<li>Why does the sociologist reject the nostalgia for an "authentic" past?<br>a) It can be exclusionary and ignore inequalities<br>b) The past was better<br>c) It is too expensive</li>
+<li>What would a more thoughtful regeneration policy involve?<br>a) Long-term affordability measures and support for independent businesses<br>b) Evicting all residents<br>c) Building only luxury apartments</li>
+<li>How does the speaker reconcile preservation with change?<br>a) By focusing on fair distribution, affordability, and continued access<br>b) By stopping all change<br>c) By demolishing old buildings</li>
+</ol>
+<h3>Task 2 — True or False</h3>
+<ol>
+<li>Architectural preservation alone is sufficient to preserve a community. — True / False</li>
+<li>A neighbourhood is simply an arrangement of buildings. — True / False</li>
+<li>Cities should remain completely unchanged. — True / False</li>
+<li>Residents are participants in the ongoing production of the city. — True / False</li>
+<li>A city's character is fixed and cannot be designed. — True / False</li>
+</ol>
+<details>
+<summary>📄 Show transcript</summary>
+<p><b>Host:</b> Urban regeneration is frequently justified through the language of improvement: safer streets, renovated buildings, cultural amenities and increased investment. Yet the very processes intended to revitalise neighbourhoods can undermine the qualities that made them distinctive. Is this contradiction unavoidable?</p>
+<p><b>Urban sociologist:</b> Not unavoidable, but certainly common. The difficulty is that urban character is often treated as a visual property. Policymakers may preserve a historic façade or restore a market square while overlooking the social relationships that gave those places their significance. A neighbourhood is not simply an arrangement of buildings; it is a network of routines, memories, businesses and informal forms of mutual support.</p>
+<p><b>Host:</b> So architectural preservation is insufficient?</p>
+<p><b>Sociologist:</b> It is necessary in some circumstances, but insufficient on its own. Imagine a traditional shopping street whose independent businesses are replaced by international chains. The buildings may look much the same, yet the social and economic ecology has been transformed. What appears to be preservation may amount to the preservation of scenery.</p>
+<p><b>Host:</b> But cities cannot remain unchanged.</p>
+<p><b>Sociologist:</b> Nor should they. The nostalgia for an allegedly authentic past can be exclusionary, particularly when it ignores earlier inequalities or the needs of newer residents. The question is not how to prevent change, but how to distribute its benefits and costs. Who can afford to remain? Who participates in planning? Which forms of local knowledge are taken seriously?</p>
+<p><b>Host:</b> What would a more thoughtful regeneration policy involve?</p>
+<p><b>Sociologist:</b> Long-term affordability measures, support for independent businesses, meaningful consultation and public spaces that remain accessible. Above all, it would recognise that residents are not merely consumers of an urban product. They are participants in the ongoing production of the city.</p>
+<p>A city's character is therefore neither fixed nor simply designed. It emerges through collective life, and any attempt to preserve it must preserve the conditions under which that life can continue.</p>
+</details>
+<details>
+<summary>✅ Show answers</summary>
+<p><b>Task 1:</b> 1-b, 2-a, 3-a, 4-a, 5-a</p>
+<p><b>Task 2:</b> 1-F, 2-F, 3-F, 4-T, 5-F</p>
+</details>` },
+{ id: 5311, level: "C2", category: "listening", topic: "listening-paradox-expertise", title: "08. The Paradox of Expertise", content: `<div class="audio-placeholder" data-audio="listening/c2/c2-paradox-of-expertise.mp3">
+  🔊 <i>Аудио: (listening/c2/c2-paradox-of-expertise.mp3)</i>
+</div>
+<h3>Task 1 — Choose the correct option</h3>
+<ol>
+<li>Why can qualified uncertainty be mistaken for weakness?<br>a) Public communication often rewards confident statements more than qualified conclusions<br>b) Experts are always wrong<br>c) People don't understand science</li>
+<li>How can expertise become a means of exclusion?<br>a) Experts are too busy<br>b) Technical decisions may be presented as beyond public discussion, hiding value judgements<br>c) It is too expensive to train experts</li>
+<li>What is the challenge regarding expertise?<br>a) To abandon it completely<br>b) To grant it unlimited authority<br>c) To distinguish questions where it is decisive from those needing democratic judgement</li>
+<li>What balance does the speaker advocate?<br>a) Trust without deference and scepticism without cynicism<br>b) Blind obedience<br>c) Complete rejection of experts</li>
+<li>What does intellectual honesty sometimes consist of?<br>a) Saying precisely what cannot yet be known<br>b) Pretending to know everything<br>c) Never admitting mistakes</li>
+</ol>
+<h3>Task 2 — True or False</h3>
+<ol>
+<li>We rely on specialists to interpret evidence we cannot examine ourselves. — True / False</li>
+<li>An expert expressing a range of possible outcomes is demonstrating weakness. — True / False</li>
+<li>Data alone can determine how society ought to weigh competing interests. — True / False</li>
+<li>All policy choices can be settled by evidence alone. — True / False</li>
+<li>Specialised knowledge is indispensable to complex societies. — True / False</li>
+</ol>
+<details>
+<summary>📄 Show transcript</summary>
+<p><b>Speaker:</b> Expertise is indispensable to complex societies, yet public confidence in experts is often unstable. We rely on specialists to interpret evidence that most of us lack the time or training to examine, but the authority this creates can become a source of tension. The expert is expected to be decisive, even when the evidence is incomplete; transparent, even when the underlying methods are highly technical; and impartial, despite working within institutions that have their own interests.</p>
+<p>One source of misunderstanding is the distinction between uncertainty and ignorance. A scientist who expresses a range of possible outcomes may be demonstrating intellectual discipline rather than weakness. Nevertheless, public communication often rewards confidence more readily than qualification. A carefully limited conclusion can appear less persuasive than an emphatic claim, even when the former is more defensible.</p>
+<p>There is a corresponding danger on the other side: the indiscriminate celebration of expertise can turn specialised knowledge into an instrument of exclusion. If decisions are presented as purely technical, questions about values and priorities may be removed from public debate. Yet many policy choices cannot be settled by evidence alone. Data may establish the likely consequences of an action, but they cannot determine how society ought to weigh competing interests.</p>
+<p>The challenge, then, is neither to abandon expertise nor to grant it unlimited authority. It is to distinguish the questions on which specialised knowledge is decisive from those that require broader democratic judgement.</p>
+<p>A mature relationship with expertise would involve trust without deference, scepticism without cynicism and a willingness to recognise that intellectual honesty sometimes consists in saying precisely what cannot yet be known.</p>
+</details>
+<details>
+<summary>✅ Show answers</summary>
+<p><b>Task 1:</b> 1-a, 2-b, 3-c, 4-a, 5-a</p>
+<p><b>Task 2:</b> 1-T, 2-F, 3-F, 4-F, 5-T</p>
+</details>` },
+{ id: 5312, level: "C2", category: "listening", topic: "listening-meaning-originality", title: "09. The Meaning of Originality", content: `<div class="audio-placeholder" data-audio="listening/c2/c2-meaning-of-originality.mp3">
+  🔊 <i>Аудио: (listening/c2/c2-meaning-of-originality.mp3)</i>
+</div>
+<h3>Task 1 — Choose the correct option</h3>
+<ol>
+<li>Why does the historian reject the idea of absolute invention?<br>a) Because artists inevitably work with inherited techniques and history<br>b) Because artists are not creative<br>c) Because nothing is ever new</li>
+<li>How can an artist transform an established form without abandoning it?<br>a) By revealing overlooked possibilities or changing emphasis and context<br>b) By copying it exactly<br>c) By destroying it</li>
+<li>What is the art market's role in this?<br>a) It always rewards profound reinterpretation<br>b) It sometimes rewards superficial difference and excessive novelty<br>c) It ignores originality completely</li>
+<li>What distinction is made between being first and being original?<br>a) Being first is a historical fact; originality is an interpretive judgement<br>b) They are exactly the same thing<br>c) Originality is a historical fact</li>
+<li>What is the conclusion about the most original artists?<br>a) They escape tradition entirely<br>b) They understand tradition deeply enough to alter its meaning<br>c) They never look at the past</li>
+</ol>
+<h3>Task 2 — True or False</h3>
+<ol>
+<li>The pursuit of novelty can become restrictive in its own right. — True / False</li>
+<li>No artist creates outside history. — True / False</li>
+<li>Originality may consist in making an established form reveal previously overlooked possibilities. — True / False</li>
+<li>An artist who revisits an old form is always derivative. — True / False</li>
+<li>A work can look unusual but have little to say. — True / False</li>
+</ol>
+<details>
+<summary>📄 Show transcript</summary>
+<p><b>Interviewer:</b> Originality is often treated as the defining virtue of artistic creation. We praise works for being unprecedented, for breaking conventions or establishing entirely new forms. Yet many artists have argued that the pursuit of novelty can become restrictive in its own right. How do you understand this tension?</p>
+<p><b>Art historian:</b> The difficulty begins when originality is confused with absolute invention. No artist creates outside history. Techniques, genres, symbols and even acts of rebellion are inherited from earlier practices. What appears unprecedented is often a new arrangement of existing elements, or a shift in the context through which familiar forms are understood.</p>
+<p><b>Interviewer:</b> Does that diminish the achievement of an original work?</p>
+<p><b>Art historian:</b> Not at all. It changes the criteria by which we recognise it. Originality may consist in making an established form reveal possibilities that were previously overlooked. A composer can transform a familiar musical structure through timing or emphasis; a novelist can use a conventional narrative voice to expose assumptions that the tradition itself had concealed.</p>
+<p><b>Interviewer:</b> But surely the art market rewards novelty.</p>
+<p><b>Art historian:</b> It does, sometimes to an excessive degree. The demand for constant innovation can produce a superficial kind of difference: work that looks unusual but has little to say. Conversely, an artist who revisits an old form may be dismissed as derivative, even when the work offers a profound reinterpretation.</p>
+<p><b>Interviewer:</b> So originality is not simply a matter of being first?</p>
+<p><b>Art historian:</b> Precisely. Being first is a historical fact; being original is an interpretive judgement. It depends on what a work does with its inheritance, whether it transforms our understanding and whether its choices feel necessary rather than merely fashionable.</p>
+<p>Perhaps the most original artists are not those who escape tradition, but those who understand it deeply enough to alter its meaning.</p>
+</details>
+<details>
+<summary>✅ Show answers</summary>
+<p><b>Task 1:</b> 1-a, 2-a, 3-b, 4-a, 5-b</p>
+<p><b>Task 2:</b> 1-T, 2-T, 3-T, 4-F, 5-T</p>
+</details>`}
 ];

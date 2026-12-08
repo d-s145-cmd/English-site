@@ -564,170 +564,249 @@ window.B2_MATERIALS = [
 <li>What is one proposed solution? → [[media literacy|educated citizens|labelling disputed content]]</li>
 <li>What does the author think is needed? → [[educated citizens, responsible platforms, credible journalism|a combination of solutions]]</li>
 </ol>` },
-{ id: 3306, level: "B2", category: "listening", topic: "listening-job-offer", title: "01. Negotiating a Job Offer — Переговоры о работе", content: `<div class="audio-placeholder" data-audio="listening/b2/b2-job-offer.mp3">
-  🔊 <i>Аудио: (listening/b2/b2-job-offer.mp3)</i>
+{ id: 3306, level: "B2", category: "listening", topic: "listening-cars-seminar", title: "01. University Seminar: Restricting Cars", content: `<div class="audio-placeholder" data-audio="listening/b2/b2-cars-seminar.mp3">
+  🔊 <i>Аудио: (listening/b2/b2-cars-seminar.mp3)</i>
 </div>
 <h3>Task 1 — Choose the correct option</h3>
 <ol>
-<li>What is the candidate mainly concerned about?<br>a) The starting salary<br>b) The holiday allowance<br>c) The job location</li>
-<li>What is the company's initial offer?<br>a) £40,000<br>b) £42,000<br>c) £45,000</li>
-<li>What does the candidate reference as leverage?<br>a) A competing offer<br>b) Extensive experience<br>c) A personal connection</li>
-<li>What does the company offer instead of a higher salary?<br>a) A one-off bonus<br>b) Extra holiday<br>c) Flexible working</li>
-<li>What does the candidate decide to do?<br>a) Accept the offer<br>b) Reject the offer<br>c) Ask for time to think</li>
+<li>What is the main objective of restricting cars according to Speaker 1?<br>a) To punish drivers<br>b) To make other forms of transport more attractive<br>c) To increase public transport costs</li>
+<li>Who might be disadvantaged by these restrictions?<br>a) People who work night shifts or care for relatives<br>b) Tourists<br>c) Public transport workers</li>
+<li>How does Speaker 1 suggest implementing restrictions?<br>a) Immediately and strictly<br>b) Gradually, alongside investment and exemptions<br>c) Only in the city centre</li>
+<li>Why does Speaker 2 emphasise consultation?<br>a) Residents should influence decisions before they are final<br>b) It is a legal requirement<br>c) It saves money for the council</li>
+<li>What role could pilot schemes play?<br>a) They can replace permanent changes<br>b) They reveal problems before permanent implementation<br>c) They can reduce the number of drivers</li>
 </ol>
 <h3>Task 2 — True or False</h3>
 <ol>
-<li>The company initially offers £42,000. — True / False</li>
-<li>The candidate wants £45,000. — True / False</li>
-<li>The company offers a higher salary than requested. — True / False</li>
-<li>The company offers flexible working after probation. — True / False</li>
-<li>The candidate accepts immediately. — True / False</li>
+<li>Speaker 1 thinks private vehicles take up a disproportionate amount of space. — True / False</li>
+<li>Speaker 2 believes everyone has access to frequent public transport. — True / False</li>
+<li>Both speakers agree that implementation is crucial. — True / False</li>
+<li>Speaker 1 is against any form of exemptions. — True / False</li>
+<li>Residents should be merely informed after the decisions are made. — True / False</li>
 </ol>
 <details>
 <summary>📄 Show transcript</summary>
-<p><b>HR Manager:</b> We're delighted to offer you the position. The starting salary is forty-two thousand pounds.</p>
-<p><b>Candidate:</b> Thank you. I'm very interested, but I was hoping for something closer to forty-five thousand, given my experience.</p>
-<p><b>HR Manager:</b> I appreciate that. Unfortunately, forty-two is the top of the band for this role. That said, we could offer a one-off signing bonus of three thousand pounds, and flexible working after the probation period.</p>
-<p><b>Candidate:</b> That's a good offer. Could I have a couple of days to think about it and come back to you?</p>
-<p><b>HR Manager:</b> Of course. Take until Friday — but I'd encourage you to make a decision soon.</p>
+<p><b>Chair:</b> Today's discussion concerns proposals to restrict private cars in city centres. I'll ask each speaker to outline their position before we open the floor.</p>
+<p><b>Speaker 1:</b> The case for restrictions is stronger than it may initially appear. Private vehicles occupy a disproportionate amount of public space, contribute to air pollution and make streets less pleasant for pedestrians. Where cities have introduced reliable alternatives, reducing car traffic has often improved local conditions. The point is not to punish drivers, but to make other forms of transport more attractive.</p>
+<p><b>Speaker 2:</b> I agree with the objectives, but I'm concerned about the assumptions behind the policy. Not everyone has access to frequent public transport. People who work night shifts, care for relatives or live in poorly connected areas may depend on cars. If restrictions are introduced before alternatives are available, the policy will affect lower-income residents most severely.</p>
+<p><b>Chair:</b> Could the two positions be reconciled?</p>
+<p><b>Speaker 1:</b> Potentially. Restrictions could be introduced gradually, alongside investment in buses, cycling infrastructure and accessible transport. Exemptions may be appropriate for certain users, although they would need clear criteria.</p>
+<p><b>Speaker 2:</b> I'd add that consultation matters. Residents should be involved before decisions are finalised, not merely informed after the fact. Pilot schemes could help authorities identify problems before making permanent changes.</p>
+<p><b>Chair:</b> So there appears to be some agreement that the objective may be justified, but implementation is crucial.</p>
 </details>
 <details>
 <summary>✅ Show answers</summary>
-<p><b>Task 1:</b> 1-a, 2-b, 3-b, 4-a, 5-c</p>
-<p><b>Task 2:</b> 1-T, 2-T, 3-F, 4-T, 5-F</p>
+<p><b>Task 1:</b> 1-b, 2-a, 3-b, 4-a, 5-b</p>
+<p><b>Task 2:</b> 1-T, 2-F, 3-T, 4-F, 5-F</p>
 </details>` },
-{ id: 3307, level: "B2", category: "listening", topic: "listening-remote-learning", title: "02. Debating Remote Learning — Дебаты об онлайн-обучении", content: `<div class="audio-placeholder" data-audio="listening/b2/b2-remote-learning.mp3">
-  🔊 <i>Аудио: (listening/b2/b2-remote-learning.mp3)</i>
+{ id: 3307, level: "B2", category: "listening", topic: "listening-four-day-week", title: "02. Workplace Discussion: Four-Day Week", content: `<div class="audio-placeholder" data-audio="listening/b2/b2-four-day-week.mp3">
+  🔊 <i>Аудио: (listening/b2/b2-four-day-week.mp3)</i>
 </div>
 <h3>Task 1 — Choose the correct option</h3>
 <ol>
-<li>What is the main topic of the debate?<br>a) School uniforms<br>b) Online learning<br>c) Exam reform</li>
-<li>What does Sarah say about remote learning?<br>a) It is always effective<br>b) It cannot replace face-to-face teaching<br>c) It is cheaper for schools</li>
-<li>What does James argue?<br>a) Online learning should replace classrooms<br>b) A hybrid model is needed<br>c) Remote learning should be abolished</li>
-<li>What does Sarah suggest should happen?<br>a) A hybrid model<br>b) A full return to in-person<br>c) A complete switch to online</li>
-<li>What do both speakers agree on?<br>a) Technology is useless<br>b) Teachers are essential<br>c) The debate is pointless</li>
+<li>What assumption does Priya question?<br>a) That employees want a four-day week<br>b) That fewer working days automatically mean greater productivity<br>c) That the company can afford it</li>
+<li>Why did the previous trial succeed in James's company?<br>a) Employees worked longer hours<br>b) Meetings were reduced and focus time was protected<br>c) The company hired more staff</li>
+<li>How could daily service coverage be maintained?<br>a) By using rotating schedules<br>b) By closing on Fridays<br>c) By making everyone work from home</li>
+<li>Which measures of success are suggested?<br>a) Only the number of tasks completed<br>b) Customer satisfaction and staff wellbeing<br>c) The amount of money saved</li>
+<li>What is the proposed next step?<br>a) A three-month pilot in two departments<br>b) A permanent change for the whole company<br>c) A survey for customers</li>
 </ol>
 <h3>Task 2 — True or False</h3>
 <ol>
-<li>Sarah is sceptical about remote learning. — True / False</li>
-<li>Sarah argues remote learning completely failed. — True / False</li>
-<li>James supports a hybrid model. — True / False</li>
-<li>Both speakers agree teachers are essential. — True / False</li>
-<li>Sarah wants to abolish remote learning entirely. — True / False</li>
+<li>Priya believes workloads don't need to be redesigned. — True / False</li>
+<li>James's previous company simply squeezed five days into four. — True / False</li>
+<li>Priya suggests some employees might take Monday off. — True / False</li>
+<li>James thinks measuring only tasks completed could hurt quality. — True / False</li>
+<li>The manager wants to review the workload only at the end of the trial. — True / False</li>
 </ol>
 <details>
 <summary>📄 Show transcript</summary>
-<p><b>Moderator:</b> Tonight's debate: is remote learning here to stay? Sarah, you're sceptical.</p>
-<p><b>Sarah:</b> Very sceptical. Yes, technology made it possible to continue during the pandemic, but we've seen the damage. Students miss the social dimension of learning, teachers can't easily spot confusion, and results suffered. Remote learning can complement the classroom, but it cannot replace it.</p>
-<p><b>Moderator:</b> And James, you take a different view?</p>
-<p><b>James:</b> I do. Look, for students in rural areas or with caring responsibilities, remote learning is a lifeline. It's not about replacing teachers — it's about reaching people who would otherwise be excluded. What we need is a hybrid model, thoughtfully implemented.</p>
-<p><b>Sarah:</b> I'd agree with that. My concern is when it's used as a cost-cutting measure, replacing real human interaction.</p>
-<p><b>James:</b> On that, we completely agree.</p>
-</details>
-<details>
-<summary>✅ Show answers</summary>
-<p><b>Task 1:</b> 1-b, 2-b, 3-b, 4-a, 5-b</p>
-<p><b>Task 2:</b> 1-T, 2-F, 3-T, 4-T, 5-F</p>
-</details>` },
-{ id: 3308, level: "B2", category: "listening", topic: "listening-customs", title: "03. At Customs — На таможне", content: `<div class="audio-placeholder" data-audio="listening/b2/b2-customs.mp3">
-  🔊 <i>Аудио: (listening/b2-customs.mp3)</i>
-</div>
-<h3>Task 1 — Choose the correct option</h3>
-<ol>
-<li>Where has the traveller come from?<br>a) Spain<br>b) France<br>c) Italy</li>
-<li>What is the purpose of the trip?<br>a) Business<br>b) Tourism<br>c) Study</li>
-<li>How long will the traveller stay?<br>a) One week<br>b) Two weeks<br>c) One month</li>
-<li>What is the traveller carrying?<br>a) Only clothes<br>b) Some gifts for friends<br>c) Commercial samples</li>
-<li>What does the officer ask the traveller to do?<br>a) Pay a fine<br>b) Open the suitcase<br>c) Return to customs</li>
-</ol>
-<h3>Task 2 — True or False</h3>
-<ol>
-<li>The traveller is from Barcelona. — True / False</li>
-<li>The traveller is on business. — True / False</li>
-<li>The traveller is staying for one month. — True / False</li>
-<li>The traveller has gifts for friends. — True / False</li>
-<li>The officer asks the traveller to open the suitcase. — True / False</li>
-</ol>
-<details>
-<summary>📄 Show transcript</summary>
-<p><b>Officer:</b> Good afternoon. Passport, please. Where have you come from today?</p>
-<p><b>Traveller:</b> From Barcelona. I flew in this morning.</p>
-<p><b>Officer:</b> And what's the purpose of your visit?</p>
-<p><b>Traveller:</b> Tourism. I'm here for two weeks — I want to see the museums and the countryside.</p>
-<p><b>Officer:</b> Very good. Are you carrying any goods to declare? Anything for business, or over the duty-free limits?</p>
-<p><b>Traveller:</b> No, just clothes and a few small gifts for friends.</p>
-<p><b>Officer:</b> Could you open your suitcase, please? Just a routine check.</p>
-<p><b>Traveller:</b> Of course. Here you are.</p>
-</details>
-<details>
-<summary>✅ Show answers</summary>
-<p><b>Task 1:</b> 1-a, 2-b, 3-b, 4-b, 5-b</p>
-<p><b>Task 2:</b> 1-T, 2-F, 3-F, 4-T, 5-T</p>
-</details>` },
-{ id: 3309, level: "B2", category: "listening", topic: "listening-documentary", title: "04. Discussing a Documentary — Обсуждаем документальный фильм", content: `<div class="audio-placeholder" data-audio="listening/b2/b2-documentary.mp3">
-  🔊 <i>Аудио: (listening/b2/b2-documentary.mp3)</i>
-</div>
-<h3>Task 1 — Choose the correct option</h3>
-<ol>
-<li>What is the documentary about?<br>a) The Amazon rainforest<br>b) The Great Barrier Reef<br>c) Mount Everest</li>
-<li>What did the speakers disagree on?<br>a) The cinematography<br>b) The scientific depth<br>c) The narration</li>
-<li>Why was Ben disappointed?<br>a) The documentary was too short<br>b) The scientific content was shallow<br>c) The film was boring</li>
-<li>What did Anna appreciate?<br>a) The drone footage<br>b) The interviews with scientists<br>c) The soundtrack</li>
-<li>What did they agree on?<br>a) That it was a masterpiece<br>b) That it was worth watching<br>c) That it should be longer</li>
-</ol>
-<h3>Task 2 — True or False</h3>
-<ol>
-<li>The documentary is about the Great Barrier Reef. — True / False</li>
-<li>Ben was disappointed by the scientific content. — True / False</li>
-<li>Anna thought the documentary was a masterpiece. — True / False</li>
-<li>Ben appreciated the cinematography. — True / False</li>
-<li>Both agree the documentary is worth watching. — True / False</li>
-</ol>
-<details>
-<summary>📄 Show transcript</summary>
-<p><b>Anna:</b> So, what did you think of the documentary?</p>
-<p><b>Ben:</b> Honestly, I was a bit disappointed. The cinematography is stunning — those drone shots of the reef are incredible — but the scientific content is very shallow. It feels more like entertainment than education.</p>
-<p><b>Anna:</b> I see what you mean, but I thought the interviews with the marine biologists were well done. It's clearly aimed at a general audience, not specialists.</p>
-<p><b>Ben:</b> Fair enough. I suppose for someone who doesn't know much about coral bleaching, it's a useful introduction. I just wanted more depth.</p>
-<p><b>Anna:</b> Well, on that we agree — it's a good starting point, but it's not going to satisfy someone with a scientific background.</p>
-</details>
-<details>
-<summary>✅ Show answers</summary>
-<p><b>Task 1:</b> 1-b, 2-b, 3-b, 4-b, 5-b</p>
-<p><b>Task 2:</b> 1-T, 2-T, 3-F, 4-T, 5-T</p>
-</details>` },
-{ id: 3310, level: "B2", category: "listening", topic: "listening-medical-consultation", title: "05. A Medical Consultation — Медицинская консультация", content: `<div class="audio-placeholder" data-audio="listening/b2/b2-medical-consultation.mp3">
-  🔊 <i>Аудио: (listening/b2/b2-medical-consultation.mp3)</i>
-</div>
-<h3>Task 1 — Choose the correct option</h3>
-<ol>
-<li>What is the patient's main symptom?<br>a) Dizziness<br>b) Chest pain<br>c) Nausea</li>
-<li>When does the symptom occur?<br>a) At night<br>b) In the mornings<br>c) After eating</li>
-<li>What does the patient consume too much of?<br>a) Meat and salt<br>b) Sugar and coffee<br>c) Fruit and vegetables</li>
-<li>What does the doctor recommend first?<br>a) Medication<br>b) Diet changes<br>c) Surgery</li>
-<li>What test does the doctor suggest?<br>a) A blood test<br>b) An X-ray<br>c) An MRI</li>
-</ol>
-<h3>Task 2 — True or False</h3>
-<ol>
-<li>The patient has chest pain in the mornings. — True / False</li>
-<li>The patient also has shortness of breath. — True / False</li>
-<li>The patient eats a lot of salt. — True / False</li>
-<li>The doctor prescribes medication immediately. — True / False</li>
-<li>The doctor recommends a blood test. — True / False</li>
-</ol>
-<details>
-<summary>📄 Show transcript</summary>
-<p><b>Doctor:</b> Come in, have a seat. What brings you here today?</p>
-<p><b>Patient:</b> I've been having chest pain in the mornings. It usually starts when I get up.</p>
-<p><b>Doctor:</b> Any other symptoms? Shortness of breath, dizziness?</p>
-<p><b>Patient:</b> No, just the pain. It goes away after an hour or so.</p>
-<p><b>Doctor:</b> I see. Can you tell me about your diet?</p>
-<p><b>Patient:</b> I eat a lot of meat, and I suppose I add quite a lot of salt to my food.</p>
-<p><b>Doctor:</b> That's likely a contributing factor. Before we consider medication, I'd like you to try reducing salt and saturated fat. And let's do a blood test to check your cholesterol.</p>
+<p><b>Manager:</b> We've received several requests to consider a four-day working week. Before making a decision, I'd like to hear your views.</p>
+<p><b>Priya:</b> I support exploring it, but I don't think we should assume that fewer working days automatically mean greater productivity. We would need to redesign workloads and decide how to handle customer enquiries on Fridays.</p>
+<p><b>James:</b> That's fair. In my previous company, the trial worked because meetings were reduced and teams were encouraged to protect time for focused work. It wasn't simply a case of squeezing five days into four.</p>
+<p><b>Manager:</b> What about staff who provide services that must be available every day?</p>
+<p><b>Priya:</b> We could use rotating schedules. Some employees might take Monday off, others Friday, provided that the team maintains adequate coverage.</p>
+<p><b>James:</b> We should also define what success means. If we measure only the number of tasks completed, people may rush and quality could suffer. Customer satisfaction and staff wellbeing should be included.</p>
+<p><b>Manager:</b> Agreed. I propose a three-month pilot in two departments. We'll compare the results with the previous quarter and collect feedback from employees and customers.</p>
+<p><b>Priya:</b> That seems sensible, as long as the workload is reviewed during the trial rather than at the end.</p>
 </details>
 <details>
 <summary>✅ Show answers</summary>
 <p><b>Task 1:</b> 1-b, 2-b, 3-a, 4-b, 5-a</p>
+<p><b>Task 2:</b> 1-F, 2-F, 3-T, 4-T, 5-F</p>
+</details>` },
+{ id: 3308, level: "B2", category: "listening", topic: "listening-fast-fashion", title: "03. The Hidden Cost of Fast Fashion", content: `<div class="audio-placeholder" data-audio="listening/b2/b2-fast-fashion.mp3">
+  🔊 <i>Аудио: (listening/b2/b2-fast-fashion.mp3)</i>
+</div>
+<h3>Task 1 — Choose the correct option</h3>
+<ol>
+<li>What is the first issue with fast fashion mentioned by the researcher?<br>a) The high prices<br>b) The speed of production encouraging overbuying<br>c) The lack of colours</li>
+<li>Why are some garments difficult to recycle?<br>a) They are made from mixed fibres<br>b) They are too expensive<br>c) They are made of paper</li>
+<li>According to the researcher, why is individual responsibility insufficient?<br>a) Individuals are too lazy<br>b) Companies control production methods and supply chains<br>c) The government does everything</li>
+<li>What should consumers do according to the text?<br>a) Buy more clothes<br>b) Buy fewer items and choose durable materials<br>c) Only buy online</li>
+<li>What broader question does the researcher raise?<br>a) Whether fashion can move away from constant growth<br>b) Whether people should stop wearing clothes<br>c) Whether recycling is profitable</li>
+</ol>
+<h3>Task 2 — True or False</h3>
+<ol>
+<li>Fast fashion makes clothes affordable but with hidden costs. — True / False</li>
+<li>Recycling is a complete solution to the problem of excessive production. — True / False</li>
+<li>Textile production can involve large quantities of water and chemicals. — True / False</li>
+<li>Responsibility should rest entirely with individual consumers. — True / False</li>
+<li>Companies need to improve working conditions and provide transparent information. — True / False</li>
+</ol>
+<details>
+<summary>📄 Show transcript</summary>
+<p><b>Presenter:</b> Fast fashion has transformed the clothing industry. Consumers can now buy inexpensive clothes inspired by the latest trends, often only days after those trends appear on social media. But the convenience of cheap fashion comes with costs that are not always reflected in the price tag.</p>
+<p><b>Environmental researcher:</b> The first issue is the speed of production. When companies release new collections every few weeks, they encourage customers to buy more than they actually need. A significant proportion of these clothes are worn only a handful of times before being discarded.</p>
+<p><b>Presenter:</b> And what about the manufacturing process?</p>
+<p><b>Researcher:</b> It can involve enormous quantities of water, energy and chemicals. Textile production also creates pollution, particularly when wastewater is released without adequate treatment. We should also consider transportation, packaging and the emissions associated with global supply chains.</p>
+<p><b>Presenter:</b> Some brands have introduced recycling programmes. Are these enough?</p>
+<p><b>Researcher:</b> They can be useful, but we should be cautious about treating recycling as a complete solution. Many garments are made from mixed fibres, which makes them difficult to process. More importantly, recycling does not address the underlying problem of excessive production.</p>
+<p><b>Presenter:</b> What changes would make a difference?</p>
+<p><b>Researcher:</b> Consumers can buy fewer items, choose durable materials and repair clothes instead of replacing them. However, responsibility cannot rest entirely with individuals. Companies need to improve working conditions, provide transparent information and design products that last.</p>
+<p>The broader question is whether the fashion industry can move away from a model based on constant growth and towards one that values quality, durability and responsible consumption.</p>
+</details>
+<details>
+<summary>✅ Show answers</summary>
+<p><b>Task 1:</b> 1-b, 2-a, 3-b, 4-b, 5-a</p>
 <p><b>Task 2:</b> 1-T, 2-F, 3-T, 4-F, 5-T</p>
 </details>` },
+{ id: 3309, level: "B2", category: "listening", topic: "listening-sleep-memory", title: "04. The Science of Sleep and Memory", content: `<div class="audio-placeholder" data-audio="listening/b2/b2-sleep-memory.mp3">
+  🔊 <i>Аудио: (listening/b2/b2-sleep-memory.mp3)</i>
+</div>
+<h3>Task 1 — Choose the correct option</h3>
+<ol>
+<li>What happens to the brain during sleep?<br>a) It switches off completely<br>b) It remains remarkably active<br>c) It stops processing information</li>
+<li>What does the brain do with memories during sleep?<br>a) It deletes all of them<br>b) It reorganises them and strengthens some connections<br>c) It stores them in the cloud</li>
+<li>Why is studying all night a bad strategy?<br>a) It costs too much money<br>b) A lack of sleep interferes with concentration and recall<br>c) It makes you hungry</li>
+<li>What is deep sleep associated with?<br>a) Emotional processing<br>b) The consolidation of facts and experiences<br>c) Physical movement</li>
+<li>Does sleep replace effective study?<br>a) Yes, completely<br>b) No, regular practice and understanding remain essential<br>c) Only for students</li>
+</ol>
+<h3>Task 2 — True or False</h3>
+<ol>
+<li>During the day, we encounter an enormous amount of information. — True / False</li>
+<li>Reviewing information shortly before sleep can support memory. — True / False</li>
+<li>REM sleep has been linked to emotional processing. — True / False</li>
+<li>Reading a textbook once and going to bed guarantees you will remember everything. — True / False</li>
+<li>Students should sacrifice rest before an examination. — True / False</li>
+</ol>
+<details>
+<summary>📄 Show transcript</summary>
+<p><b>Lecturer:</b> People often think of sleep as a period when the brain simply switches off. In reality, the brain remains remarkably active, carrying out processes that are essential for learning and memory.</p>
+<p>During the day, we encounter an enormous amount of information. Some of it is important, while much of it is temporary and irrelevant. During sleep, the brain appears to reorganise certain memories, strengthening some connections and reducing the importance of others.</p>
+<p>This process is particularly relevant to students. Research suggests that reviewing information shortly before sleep can support memory, although this does not mean that studying all night is a good strategy. In fact, a lack of sleep can interfere with concentration, decision-making and the ability to recall previously learned material.</p>
+<p>Different stages of sleep seem to contribute to different aspects of memory. Deep sleep is associated with the consolidation of facts and experiences, while REM sleep has been linked to emotional processing and certain forms of learning.</p>
+<p>However, sleep should not be viewed as a replacement for effective study. If someone reads a textbook once and then goes to bed, they are unlikely to remember everything. Regular practice, meaningful repetition and understanding remain essential.</p>
+<p>The practical lesson is fairly simple: students should organise their study schedules in a way that allows them to sleep sufficiently. Instead of sacrificing rest before an examination, they may benefit more from revising consistently over several days.</p>
+</details>
+<details>
+<summary>✅ Show answers</summary>
+<p><b>Task 1:</b> 1-b, 2-b, 3-b, 4-b, 5-b</p>
+<p><b>Task 2:</b> 1-T, 2-T, 3-T, 4-F, 5-F</p>
+</details>` },
+{ id: 3310, level: "B2", category: "listening", topic: "listening-historic-railway", title: "05. Restoring an Historic Railway", content: `<div class="audio-placeholder" data-audio="listening/b2/b2-historic-railway.mp3">
+  🔊 <i>Аудио: (listening/b2/b2-historic-railway.mp3)</i>
+</div>
+<h3>Task 1 — Choose the correct option</h3>
+<ol>
+<li>Why does the project director want to restore the railway?<br>a) For tourists<br>b) To support local businesses and make the area accessible<br>c) Because it is a hobby</li>
+<li>What alternative use for the route was considered?<br>a) A cycling path<br>b) A new road<br>c) A shopping centre</li>
+<li>What is the biggest obstacle at present?<br>a) Lack of money<br>b) Public opposition<br>c) The technical assessment taking longer than expected</li>
+<li>Why does the director refuse to promise a reopening date?<br>a) They are still at the planning stage<br>b) They don't want to reopen it<br>c) The government forbids it</li>
+<li>What does the director want to produce now?<br>a) A realistic proposal<br>b) A new station<br>c) A timetable</li>
+</ol>
+<h3>Task 2 — True or False</h3>
+<ol>
+<li>The railway line closed nearly forty years ago. — True / False</li>
+<li>The project will be inexpensive. — True / False</li>
+<li>A cycling route would provide the same transport service for residents. — True / False</li>
+<li>Public support for the railway is strong. — True / False</li>
+<li>Several bridges need detailed inspection. — True / False</li>
+</ol>
+<details>
+<summary>📄 Show transcript</summary>
+<p><b>Interviewer:</b> The old railway line between Westbridge and Millford was closed nearly forty years ago. Now, a group of local residents is trying to bring it back. What made you take on such a difficult project?</p>
+<p><b>Project director:</b> The railway was once central to the region's economy. It connected several small communities with the nearest industrial town. When the line closed, travelling became more difficult, particularly for people without cars. We believe restoring it could support local businesses and make the area more accessible.</p>
+<p><b>Interviewer:</b> Surely the cost is enormous?</p>
+<p><b>Director:</b> It is. The project requires significant investment in tracks, bridges, stations and safety systems. We are not pretending that it will be inexpensive. That's why we are working with local councils, transport specialists and potential investors.</p>
+<p><b>Interviewer:</b> Have you considered turning the route into a cycling path instead?</p>
+<p><b>Director:</b> Yes, and it is an interesting alternative. A cycling route would be cheaper and could attract visitors. However, it would not provide the same transport service for residents, especially those who need to travel to work or attend appointments.</p>
+<p><b>Interviewer:</b> What is the biggest obstacle at present?</p>
+<p><b>Director:</b> Public support is strong, but the technical assessment is taking longer than expected. Several bridges need detailed inspection, and we must establish whether the original stations can be adapted to modern standards.</p>
+<p><b>Interviewer:</b> When might the railway reopen?</p>
+<p><b>Director:</b> It would be irresponsible to promise a date. We are still at the planning stage. What matters now is producing a realistic proposal rather than announcing an ambitious deadline that cannot be met.</p>
+</details>
+<details>
+<summary>✅ Show answers</summary>
+<p><b>Task 1:</b> 1-b, 2-a, 3-c, 4-a, 5-a</p>
+<p><b>Task 2:</b> 1-T, 2-F, 3-F, 4-T, 5-T</p>
+</details>` },
+{ id: 3311, level: "B2", category: "listening", topic: "listening-digital-museums", title: "06. When Museums Go Digital", content: `<div class="audio-placeholder" data-audio="listening/b2/b2-digital-museums.mp3">
+  🔊 <i>Аудио: (listening/b2/b2-digital-museums.mp3)</i>
+</div>
+<h3>Task 1 — Choose the correct option</h3>
+<ol>
+<li>How can virtual exhibitions benefit people?<br>a) They can visit museums from thousands of kilometres away<br>b) They don't have to pay<br>c) They can touch the objects</li>
+<li>What can interactive displays do for physically present visitors?<br>a) Give them free food<br>b) Provide additional context, like digital reconstructions<br>c) Replace the actual objects</li>
+<li>What risk does the curator associate with digital effects?<br>a) They are too boring<br>b) Visitors may remember the animation instead of the historical artefact<br>c) They are always inaccurate</li>
+<li>What is expensive according to the curator?<br>a) Maintaining the technology<br>b) Buying historical artefacts<br>c) Hiring guides</li>
+<li>What role should technology play in museums?<br>a) Replace the collection<br>b) Support interpretation and understanding<br>c) Make the museum look modern</li>
+</ol>
+<h3>Task 2 — True or False</h3>
+<ol>
+<li>Digital archives allow researchers to examine documents without travelling. — True / False</li>
+<li>Every visitor wants to interact with a screen. — True / False</li>
+<li>A museum's primary responsibility is to encourage curiosity and preserve objects. — True / False</li>
+<li>Digital technology is cheap to maintain. — True / False</li>
+<li>Technology should not replace the historical artefact. — True / False</li>
+</ol>
+<details>
+<summary>📄 Show transcript</summary>
+<p><b>Host:</b> Museums have traditionally been associated with physical collections and quiet exhibition rooms. Yet many institutions are now investing in digital technology. Does this represent a genuine improvement or simply an attempt to appear modern?</p>
+<p><b>Museum curator:</b> It depends on how the technology is used. A virtual exhibition can make a collection accessible to someone who lives thousands of kilometres away. Digital archives also allow researchers to examine documents and objects without travelling to the museum.</p>
+<p><b>Host:</b> What about visitors who are physically present?</p>
+<p><b>Curator:</b> Interactive displays can provide additional context. Imagine looking at an ancient building and being able to see a digital reconstruction of how it might have appeared centuries ago. That can help visitors understand details that are difficult to communicate through a label or photograph.</p>
+<p><b>Host:</b> Are there disadvantages?</p>
+<p><b>Curator:</b> Certainly. Technology is expensive to maintain, and not every visitor wants to interact with a screen. There is also a risk that digital effects become more memorable than the objects themselves. If people remember the animation but pay little attention to the historical artefact, something has gone wrong.</p>
+<p><b>Host:</b> So what is the ideal balance?</p>
+<p><b>Curator:</b> Technology should support interpretation, not replace it. A museum's primary responsibility is to preserve objects, provide reliable information and encourage curiosity. Digital tools are valuable when they help achieve those goals.</p>
+</details>
+<details>
+<summary>✅ Show answers</summary>
+<p><b>Task 1:</b> 1-a, 2-b, 3-b, 4-a, 5-b</p>
+<p><b>Task 2:</b> 1-T, 2-F, 3-T, 4-F, 5-T</p>
+</details>` },
+{ id: 3312, level: "B2", category: "listening", topic: "listening-future-libraries", title: "07. The Changing Role of Public Libraries", content: `<div class="audio-placeholder" data-audio="listening/b2/b2-future-libraries.mp3">
+  🔊 <i>Аудио: (listening/b2/b2-future-libraries.mp3)</i>
+</div>
+<h3>Task 1 — Choose the correct option</h3>
+<ol>
+<li>What new services do libraries provide besides lending books?<br>a) Free internet, study areas, and digital skills workshops<br>b) Selling coffee<br>c) Renting out movies</li>
+<li>Why do some people use the library?<br>a) To sleep<br>b) Because they don't have a suitable place to work at home<br>c) To meet celebrities</li>
+<li>How has technology affected the library's work?<br>a) It made it easier to borrow e-books and reserve materials<br>b) It made the library useless<br>c) It replaced all staff</li>
+<li>What new responsibility does technology create?<br>a) Helping visitors recognise unreliable information<br>b) Fixing computers<br>c) Selling electronics</li>
+<li>What is the biggest challenge for libraries?<br>a) Funding<br>b) Lack of books<br>c) Too many visitors</li>
+</ol>
+<h3>Task 2 — True or False</h3>
+<ol>
+<li>Traditional reading is becoming completely unimportant in libraries. — True / False</li>
+<li>The library can be a cultural centre and a place where different people meet. — True / False</li>
+<li>Readers can now attend certain events remotely. — True / False</li>
+<li>Modern services require trained staff and updated equipment. — True / False</li>
+<li>The importance of libraries doesn't need long-term investment. — True / False</li>
+</ol>
+<details>
+<summary>📄 Show transcript</summary>
+<p><b>Reporter:</b> Public libraries are often described as places where people borrow books. However, many are expanding their services in response to changes in the way people work, study and communicate.</p>
+<p><b>Library manager:</b> Borrowing books is still important, of course, but it is no longer our only function. We provide free internet access, quiet study areas, language classes and workshops on digital skills. Some people use the library because they don't have a suitable place to work at home.</p>
+<p><b>Reporter:</b> Does this mean traditional reading is becoming less important?</p>
+<p><b>Manager:</b> Not at all. We continue to organise reading groups, author events and activities for children. What has changed is our understanding of what a library can offer. It can be a cultural centre, a learning space and a place where people from different backgrounds meet.</p>
+<p><b>Reporter:</b> How has technology affected your work?</p>
+<p><b>Manager:</b> It has made some services more convenient. Readers can borrow electronic books, reserve materials online and attend certain events remotely. But technology has also created new responsibilities. We need to help visitors recognise unreliable information and protect their personal data.</p>
+<p><b>Reporter:</b> What is the biggest challenge for libraries?</p>
+<p><b>Manager:</b> Funding. Modern services require trained staff, updated equipment and accessible buildings. It is easy to say that libraries are important, but that importance has to be reflected in long-term investment.</p>
+</details>
+<details>
+<summary>✅ Show answers</summary>
+<p><b>Task 1:</b> 1-a, 2-b, 3-a, 4-a, 5-a</p>
+<p><b>Task 2:</b> 1-F, 2-T, 3-T, 4-T, 5-F</p>
+</details>`}
 ];

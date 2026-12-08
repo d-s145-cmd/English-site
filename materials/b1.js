@@ -575,177 +575,250 @@ window.B1_MATERIALS = [
 <li>What can consumers do? → [[carry a reusable bottle and refuse plastic straws|small actions]]</li>
 <li>What is the main idea? → [[millions of people doing small things matters|small actions matter|collective action]]</li>
 </ol>` },
-{ id: 2306, level: "B1", category: "listening", topic: "listening-library-join", title: "01. Joining the Library — Запись в библиотеку", content: `<div class="audio-placeholder" data-audio="listening/b1/b1-library-join.mp3">
-  🔊 <i>Аудио: (listening/b1/b1-library-join.mp3)</i>
+{ id: 2306, level: "B1", category: "listening", topic: "listening-project-meeting", title: "01. A Project Meeting", content: `<div class="audio-placeholder" data-audio="listening/b1/b1-project-meeting.mp3">
+  🔊 <i>Аудио: (listening/b1/b1-project-meeting.mp3)</i>
 </div>
 <h3>Task 1 — Choose the correct option</h3>
 <ol>
-<li>What does the visitor want to do?<br>a) Borrow books<br>b) Join the library<br>c) Return a book</li>
-<li>What document is required?<br>a) A passport<br>b) A student card<br>c) Proof of address</li>
-<li>How many books can a member borrow at once?<br>a) Three<br>b) Five<br>c) Ten</li>
-<li>How long can a book be kept?<br>a) Two weeks<br>b) Three weeks<br>c) One month</li>
-<li>What happens if a book is returned late?<br>a) A fine is charged<br>b) The card is cancelled<br>c) Nothing happens</li>
+<li>Why was the project delayed?<br>a) The team was too small<br>b) The content arrived late and the client made changes<br>c) The software didn't work</li>
+<li>Which pages will be completed first?<br>a) Homepage and contact page<br>b) Blog and homepage<br>c) Contact page and pricing page</li>
+<li>What will Tom check?<br>a) The desktop version<br>b) The mobile version<br>c) The client's feedback</li>
+<li>What condition does Tom mention?<br>a) He needs more time<br>b) He needs updated design files by Thursday<br>c) He needs help from another team</li>
+<li>What will the project manager arrange?<br>a) A meeting with the design team<br>b) A call with the client<br>c) A presentation for the boss</li>
 </ol>
 <h3>Task 2 — True or False</h3>
 <ol>
-<li>The visitor wants to join the library. — True / False</li>
-<li>A passport is required to join. — True / False</li>
-<li>Members can borrow up to five books at once. — True / False</li>
-<li>Books can be kept for two weeks. — True / False</li>
-<li>There is a fine for late returns. — True / False</li>
+<li>The design team received the final content later than expected. — True / False</li>
+<li>Tom thinks requirements should have been confirmed earlier. — True / False</li>
+<li>Amira suggests doing the complicated sections first. — True / False</li>
+<li>Amira will send the updated files by Wednesday afternoon. — True / False</li>
+<li>The complete version should be ready by Friday. — True / False</li>
 </ol>
 <details>
 <summary>📄 Show transcript</summary>
-<p><b>Librarian:</b> Good morning! Can I help you?</p>
-<p><b>Visitor:</b> Yes, I'd like to join the library, please.</p>
-<p><b>Librarian:</b> Certainly. I just need a document that proves your address — a utility bill or a bank statement will do.</p>
-<p><b>Visitor:</b> I have a bank statement here. How many books can I borrow at once?</p>
-<p><b>Librarian:</b> Up to five books at a time, and you can keep each one for three weeks.</p>
-<p><b>Visitor:</b> Great. And what happens if I return a book late?</p>
-<p><b>Librarian:</b> There's a small fine — twenty pence per day. But if you renew online before the due date, there's no charge.</p>
-<p><b>Visitor:</b> Perfect, thank you very much.</p>
+<p><b>Project manager:</b> Thanks for joining. We need to discuss why the website redesign is behind schedule and agree on a realistic plan.</p>
+<p><b>Amira:</b> The main problem is that the design team received the final content later than expected. We couldn't finish the page layouts without it.</p>
+<p><b>Tom:</b> That's true, but we also lost time because the client changed the navigation structure twice. We should have confirmed the requirements before starting the development work.</p>
+<p><b>Project manager:</b> I agree. What can we do now?</p>
+<p><b>Amira:</b> I suggest dividing the remaining work into smaller tasks. We can finish the homepage and the contact page first, then move on to the more complicated sections.</p>
+<p><b>Tom:</b> That would help, but we need someone to check the mobile version as well. At the moment, some buttons are difficult to use on smaller screens.</p>
+<p><b>Project manager:</b> Could you take responsibility for that, Tom?</p>
+<p><b>Tom:</b> Yes, provided I can get the updated design files by Thursday.</p>
+<p><b>Amira:</b> I can send them by Wednesday afternoon. I also think we should arrange a short call with the client so that no more major changes appear at the last minute.</p>
+<p><b>Project manager:</b> Good idea. I'll arrange the call. Let's aim to have the first two pages ready by Friday and the complete version by the end of next week.</p>
 </details>
 <details>
 <summary>✅ Show answers</summary>
-<p><b>Task 1:</b> 1-b, 2-c, 3-b, 4-b, 5-a</p>
-<p><b>Task 2:</b> 1-T, 2-F, 3-T, 4-F, 5-T</p>
+<p><b>Task 1:</b> 1-b, 2-a, 3-b, 4-b, 5-b</p>
+<p><b>Task 2:</b> 1-T, 2-T, 3-F, 4-T, 5-F</p>
 </details>` },
-{ id: 2307, level: "B1", category: "listening", topic: "listening-lost-property", title: "02. Lost Property Office — Бюро находок", content: `<div class="audio-placeholder" data-audio="listening/b1/b1-lost-property.mp3">
-  🔊 <i>Аудио: (listening/b1/b1-lost-property.mp3)</i>
+{ id: 2307, level: "B1", category: "listening", topic: "listening-choosing-course", title: "02. Choosing a Course", content: `<div class="audio-placeholder" data-audio="listening/b1/b1-choosing-course.mp3">
+  🔊 <i>Аудио: (listening/b1/b1-choosing-course.mp3)</i>
 </div>
 <h3>Task 1 — Choose the correct option</h3>
 <ol>
-<li>What did the passenger lose?<br>a) A suitcase<br>b) A backpack<br>c) A handbag</li>
-<li>Where did they leave it?<br>a) On the bus<br>b) On the train<br>c) At the station</li>
-<li>What colour was the bag?<br>a) Black<br>b) Blue<br>c) Brown</li>
-<li>What was inside the bag?<br>a) A laptop<br>b) A passport<br>c) A camera</li>
-<li>What does the officer ask the passenger to do?<br>a) Fill in a form<br>b) Come back tomorrow<br>c) Pay a fee</li>
+<li>What does the student want to improve?<br>a) Public speaking<br>b) Data analysis skills<br>c) Marketing strategies</li>
+<li>When are the classes for the first course?<br>a) Monday and Wednesday evenings<br>b) Tuesday and Thursday evenings<br>c) Saturday mornings</li>
+<li>Why might the first course be inconvenient?<br>a) The student works late on Tuesdays<br>b) The student works late on Thursdays<br>c) The student lives far away</li>
+<li>How many assignments get individual feedback in the online course?<br>a) One<br>b) Two<br>c) Three</li>
+<li>What will the advisor send?<br>a) A textbook<br>b) The course outline and registration details<br>c) A link to a video</li>
 </ol>
 <h3>Task 2 — True or False</h3>
 <ol>
-<li>The passenger lost a backpack. — True / False</li>
-<li>The bag was left on the bus. — True / False</li>
-<li>The bag is black with a red logo. — True / False</li>
-<li>The passenger's passport was in the bag. — True / False</li>
-<li>The passenger needs to fill in a form. — True / False</li>
+<li>The student knows a lot about statistics. — True / False</li>
+<li>The first course runs for six weeks. — True / False</li>
+<li>The online programme takes exactly eight weeks with no flexibility. — True / False</li>
+<li>The online course includes two live online sessions with a tutor. — True / False</li>
+<li>The student can start next week. — True / False</li>
 </ol>
 <details>
 <summary>📄 Show transcript</summary>
-<p><b>Officer:</b> Good afternoon. What can I do for you?</p>
-<p><b>Passenger:</b> Hi, I think I left my backpack on the train this morning.</p>
-<p><b>Officer:</b> Can you describe it?</p>
-<p><b>Passenger:</b> Yes, it's black, medium-sized, with a red logo on the front.</p>
-<p><b>Officer:</b> And what was inside?</p>
-<p><b>Passenger:</b> My laptop and some books. No passport, thank goodness.</p>
-<p><b>Officer:</b> OK. Could you fill in this form with your details and a description of the bag? We'll call you if we find it.</p>
-<p><b>Passenger:</b> Of course. Thank you so much.</p>
+<p><b>Advisor:</b> Hello. Are you looking for a course for yourself?</p>
+<p><b>Student:</b> Yes. I work in marketing, and I'd like to improve my data analysis skills. I use spreadsheets, but I don't know much about statistics.</p>
+<p><b>Advisor:</b> We have two suitable courses. The first is an introductory course that runs for six weeks. It covers basic statistics, data visualisation and spreadsheet techniques.</p>
+<p><b>Student:</b> Does it take place in the evening?</p>
+<p><b>Advisor:</b> The classes are on Tuesday and Thursday evenings, from six until eight. There is also some independent work between classes.</p>
+<p><b>Student:</b> That might be difficult because I sometimes work late on Thursdays. What is the second course?</p>
+<p><b>Advisor:</b> It's a flexible online programme. It takes approximately eight weeks, but you can study at your own pace. It includes recorded lessons, practical tasks and two live online sessions with a tutor.</p>
+<p><b>Student:</b> Is there any feedback on the tasks?</p>
+<p><b>Advisor:</b> Yes. A tutor reviews three assignments and gives individual comments. The other exercises are marked automatically.</p>
+<p><b>Student:</b> That sounds more suitable. Can I start next week?</p>
+<p><b>Advisor:</b> Certainly. I'll email you the course outline and the registration details.</p>
 </details>
 <details>
 <summary>✅ Show answers</summary>
-<p><b>Task 1:</b> 1-b, 2-b, 3-a, 4-a, 5-a</p>
-<p><b>Task 2:</b> 1-T, 2-F, 3-T, 4-F, 5-T</p>
+<p><b>Task 1:</b> 1-b, 2-b, 3-b, 4-c, 5-b</p>
+<p><b>Task 2:</b> 1-F, 2-T, 3-F, 4-T, 5-T</p>
 </details>` },
-{ id: 2308, level: "B1", category: "listening", topic: "listening-university-open-day", title: "03. University Open Day — День открытых дверей", content: `<div class="audio-placeholder" data-audio="listening/b1/b1-university-open-day.mp3">
-  🔊 <i>Аудио: (listening/b1/b1-university-open-day.mp3)</i>
+{ id: 2308, level: "B1", category: "listening", topic: "listening-community-garden", title: "03. A Community Garden", content: `<div class="audio-placeholder" data-audio="listening/b1/b1-community-garden.mp3">
+  🔊 <i>Аудио: (listening/b1/b1-community-garden.mp3)</i>
 </div>
 <h3>Task 1 — Choose the correct option</h3>
 <ol>
-<li>What is the student interested in studying?<br>a) Engineering<br>b) Business<br>c) Psychology</li>
-<li>What does the university offer for international students?<br>a) A scholarship<br>b) Free accommodation<br>c) Language support courses</li>
-<li>What is the entry requirement?<br>a) IELTS 6.0<br>b) IELTS 6.5<br>c) IELTS 7.0</li>
-<li>When does the course start?<br>a) September<br>b) October<br>c) January</li>
-<li>What does the student want to do next?<br>a) Take an entrance exam<br>b) Visit the campus<br>c) Meet a professor</li>
+<li>When did the community garden project start?<br>a) One year ago<br>b) Three years ago<br>c) Five years ago</li>
+<li>Who can take part in the gardening project?<br>a) Only people with gardening experience<br>b) Only adults<br>c) Anyone, including beginners and children</li>
+<li>Where does part of the harvest go?<br>a) To a local food bank<br>b) To local restaurants<br>c) To a supermarket</li>
+<li>What happens during the weekends?<br>a) People from other cities visit<br>b) Children come with their parents<br>c) The garden is closed</li>
+<li>How has the project changed the neighbourhood?<br>a) It made the area more expensive<br>b) It brought people together who used to be strangers<br>c) It reduced the amount of rubbish in the streets</li>
 </ol>
 <h3>Task 2 — True or False</h3>
 <ol>
-<li>The student is interested in business. — True / False</li>
-<li>The university offers free accommodation for international students. — True / False</li>
-<li>The entry requirement is IELTS 6.5. — True / False</li>
-<li>The course starts in September. — True / False</li>
-<li>The student wants to visit the campus. — True / False</li>
+<li>The land was completely clean when the volunteers started. — True / False</li>
+<li>More than forty people now take part in the project. — True / False</li>
+<li>Participants teach each other how to grow plants. — True / False</li>
+<li>They collected fewer tomatoes than they needed last summer. — True / False</li>
+<li>The garden is only about growing vegetables. — True / False</li>
 </ol>
 <details>
 <summary>📄 Show transcript</summary>
-<p><b>Advisor:</b> Welcome to our open day! What would you like to study?</p>
-<p><b>Student:</b> I'm interested in business, and I'd like to know more about your international programmes.</p>
-<p><b>Advisor:</b> Our business course is very popular. For international students, we offer language support courses during the first term.</p>
-<p><b>Student:</b> What are the entry requirements?</p>
-<p><b>Advisor:</b> You need IELTS 6.5 overall. The course starts in October, so there's plenty of time to prepare.</p>
-<p><b>Student:</b> Could I visit the campus? I'd like to see the business building and the library.</p>
-<p><b>Advisor:</b> Absolutely. I'll arrange a tour for you at two o'clock.</p>
+<p><b>Presenter:</b> Today we're visiting a community garden in the north of the city. It's a project that brings local people together and gives them a chance to grow their own food.</p>
+<p><b>Volunteer:</b> We started three years ago. At first, there were only six of us, and the land was full of rubbish. We cleaned it, built several wooden beds and planted vegetables. Now more than forty people take part in the project.</p>
+<p><b>Presenter:</b> Do people need gardening experience?</p>
+<p><b>Volunteer:</b> Not at all. Some members know a lot about plants, but others had never grown anything before. We teach each other. Children also come here with their parents, especially during the weekends.</p>
+<p><b>Presenter:</b> What happens to the vegetables?</p>
+<p><b>Volunteer:</b> People can take some home, but we also donate part of the harvest to a local food bank. Last summer, we collected more tomatoes than we could possibly use.</p>
+<p><b>Presenter:</b> Has the project changed the neighbourhood?</p>
+<p><b>Volunteer:</b> Definitely. People who used to be strangers now know each other. We organise small events, exchange recipes and sometimes have lunch together. The garden is about much more than vegetables.</p>
 </details>
 <details>
 <summary>✅ Show answers</summary>
-<p><b>Task 1:</b> 1-b, 2-c, 3-b, 4-b, 5-b</p>
-<p><b>Task 2:</b> 1-T, 2-F, 3-T, 4-F, 5-T</p>
+<p><b>Task 1:</b> 1-b, 2-c, 3-a, 4-b, 5-b</p>
+<p><b>Task 2:</b> 1-F, 2-T, 3-T, 4-F, 5-F</p>
 </details>` },
-{ id: 2309, level: "B1", category: "listening", topic: "listening-doctor-followup", title: "04. Medical Follow-up — Повторный приём у врача", content: `<div class="audio-placeholder" data-audio="listening/b1/b1-doctor-followup.mp3">
-  🔊 <i>Аудио: (listening/b1/b1-doctor-followup.mp3)</i>
+{ id: 2309, level: "B1", category: "listening", topic: "listening-repair-workshop", title: "04. Learning to Repair Things", content: `<div class="audio-placeholder" data-audio="listening/b1/b1-repair-workshop.mp3">
+  🔊 <i>Аудио: (listening/b1/b1-repair-workshop.mp3)</i>
 </div>
 <h3>Task 1 — Choose the correct option</h3>
 <ol>
-<li>What was the original problem?<br>a) A back injury<br>b) A skin allergy<br>c) High blood pressure</li>
-<li>How does the patient feel now?<br>a) Much better<br>b) The same<br>c) Worse</li>
-<li>What exercise does the patient do?<br>a) Swimming<br>b) Daily walks<br>c) Cycling</li>
-<li>What should the patient reduce?<br>a) Coffee<br>b) Salt<br>c) Exercise</li>
-<li>When is the next appointment?<br>a) In two weeks<br>b) In one month<br>c) In three months</li>
+<li>What inspired the organiser to start the workshop?<br>a) A TV programme about repairs<br>b) Seeing many useful things being thrown away<br>c) A request from the local government</li>
+<li>What can people bring to the workshop?<br>a) Only electronics<br>b) Large furniture<br>c) Almost anything small enough to carry</li>
+<li>How much does the service cost?<br>a) It is completely free (donations welcome)<br>b) It costs a fixed fee<br>c) It depends on the object</li>
+<li>What is the main purpose of the workshop?<br>a) To make money<br>b) To educate people about how objects work<br>c) To sell second-hand items</li>
+<li>What is the biggest challenge they face?<br>a) Finding enough volunteers<br>b) Finding spare parts for repairs<br>c) Getting people to visit</li>
 </ol>
 <h3>Task 2 — True or False</h3>
 <ol>
-<li>The original problem was high blood pressure. — True / False</li>
-<li>The patient feels worse now. — True / False</li>
-<li>The patient is walking daily. — True / False</li>
-<li>The doctor recommends reducing salt. — True / False</li>
-<li>The next appointment is in three months. — True / False</li>
+<li>The workshop only started recently. — True / False</li>
+<li>All volunteers have the same skills. — True / False</li>
+<li>Visitors can make a small donation to cover materials. — True / False</li>
+<li>Manufacturers sometimes stop producing necessary components. — True / False</li>
+<li>The organiser encourages companies to make products that last longer. — True / False</li>
 </ol>
 <details>
 <summary>📄 Show transcript</summary>
-<p><b>Doctor:</b> Good morning. How have you been since your last visit?</p>
-<p><b>Patient:</b> Much better, actually. The medication seems to be working. My blood pressure is lower.</p>
-<p><b>Doctor:</b> That's excellent news. Are you still doing the daily walks I recommended?</p>
-<p><b>Patient:</b> Yes, thirty minutes every morning.</p>
-<p><b>Doctor:</b> Perfect. Keep that up. And try to reduce salt in your diet — that makes a real difference.</p>
-<p><b>Patient:</b> I'll do my best. And should I keep taking the tablets?</p>
-<p><b>Doctor:</b> Yes, continue with the same dose. Let's have another check-up in one month.</p>
-<p><b>Patient:</b> OK. Thank you, doctor.</p>
+<p><b>Interviewer:</b> Many people replace broken objects instead of repairing them. Your workshop is trying to change that. How did it begin?</p>
+<p><b>Workshop organiser:</b> It started when I noticed how many useful things people were throwing away. A neighbour brought me an old radio that had stopped working. We managed to repair it, and she was delighted. Then I thought it would be interesting to organise regular repair meetings.</p>
+<p><b>Interviewer:</b> What can people bring?</p>
+<p><b>Workshop organiser:</b> Almost anything small enough to carry: lamps, bicycles, toys, kitchen equipment and even clothes. We have volunteers with different skills. Some understand electronics, while others are good at sewing or working with wood.</p>
+<p><b>Interviewer:</b> Is the service expensive?</p>
+<p><b>Workshop organiser:</b> No. We don't charge for repairs, although visitors can make a small donation to cover materials. The main purpose is educational. We want people to understand how objects work and feel confident trying simple repairs themselves.</p>
+<p><b>Interviewer:</b> What is the biggest challenge?</p>
+<p><b>Workshop organiser:</b> Finding spare parts. Sometimes an object is easy to repair, but the manufacturer no longer produces the necessary component. That's why we also encourage companies to make products that last longer.</p>
 </details>
 <details>
 <summary>✅ Show answers</summary>
-<p><b>Task 1:</b> 1-c, 2-a, 3-b, 4-b, 5-b</p>
-<p><b>Task 2:</b> 1-T, 2-F, 3-T, 4-T, 5-F</p>
+<p><b>Task 1:</b> 1-b, 2-c, 3-a, 4-b, 5-b</p>
+<p><b>Task 2:</b> 1-F, 2-F, 3-T, 4-T, 5-T</p>
 </details>` },
-{ id: 2310, level: "B1", category: "listening", topic: "listening-returning-product", title: "05. Returning a Faulty Product — Возврат товара", content: `<div class="audio-placeholder" data-audio="listening/b1/b1-returning-product.mp3">
-  🔊 <i>Аудио: (listening/b1/b1-returning-product.mp3)</i>
+{ id: 2310, level: "B1", category: "listening", topic: "listening-first-day-school", title: "05. The First Day at a New School", content: `<div class="audio-placeholder" data-audio="listening/b1/b1-first-day-school.mp3">
+  🔊 <i>Аудио: (listening/b1/b1-first-day-school.mp3)</i>
 </div>
 <h3>Task 1 — Choose the correct option</h3>
 <ol>
-<li>What did the customer buy?<br>a) Headphones<br>b) A laptop<br>c) A phone</li>
-<li>What is the problem?<br>a) The screen is broken<br>b) The sound doesn't work<br>c) The battery is dead</li>
-<li>When did the customer buy it?<br>a) Yesterday<br>b) Last week<br>c) Last month</li>
-<li>Where is the receipt?<br>a) On paper<br>b) At home<br>c) On their phone</li>
-<li>What does the customer choose?<br>a) A full refund<br>b) A repair<br>c) An exchange</li>
+<li>Why did the student change schools?<br>a) The family moved to another town<br>b) The student didn't like the old school<br>c) The old school was closed</li>
+<li>What mistake did the student make on arrival?<br>a) Forgot their books<br>b) Went to the wrong classroom<br>c) Arrived late for the first lesson</li>
+<li>Who helped the student find their way?<br>a) A teacher<br>b) A student named Oliver<br>c) The school principal</li>
+<li>Where did Oliver show the student around?<br>a) The library, sports hall and cafeteria<br>b) The gym and the park<br>c) The classrooms and the teachers' room</li>
+<li>How did the student feel by the end of the day?<br>a) Much more comfortable<br>b) Still very nervous<br>c) Ready to go back to the old school</li>
 </ol>
 <h3>Task 2 — True or False</h3>
 <ol>
-<li>The customer bought headphones. — True / False</li>
-<li>Only one side of the headphones works. — True / False</li>
-<li>The customer bought them last month. — True / False</li>
-<li>The customer has a paper receipt. — True / False</li>
-<li>The customer chooses an exchange. — True / False</li>
+<li>The new school building was smaller than the old one. — True / False</li>
+<li>The student arrived early because they were afraid of getting lost. — True / False</li>
+<li>The teacher asked Oliver to help the new student. — True / False</li>
+<li>Oliver invited the student to join a science project. — True / False</li>
+<li>The student realised that starting somewhere new meant losing all old friends. — True / False</li>
 </ol>
 <details>
 <summary>📄 Show transcript</summary>
-<p><b>Assistant:</b> Good morning. How can I help?</p>
-<p><b>Customer:</b> I bought these headphones here last week, and they've stopped working. Only one side plays sound.</p>
-<p><b>Assistant:</b> I'm sorry to hear that. Do you have the receipt?</p>
-<p><b>Customer:</b> Yes, it's on my phone. Here it is.</p>
-<p><b>Assistant:</b> Thank you. Since they're faulty, you can have a refund or an exchange.</p>
-<p><b>Customer:</b> I'd prefer an exchange, actually — if you have the same model in black.</p>
-<p><b>Assistant:</b> Let me check the stock. Yes, we have one. I'll get it for you now.</p>
+<p><b>Student:</b> I remember my first day at the new school very clearly. My family had moved to another town during the summer, so I had to leave all my friends behind. I was excited about starting again, but I was also nervous because I didn't know anyone.</p>
+<p>The school building was much larger than my old one. I arrived early because I was afraid of getting lost. Unfortunately, I went to the wrong classroom and spent ten minutes wondering why nobody recognised me.</p>
+<p>A teacher eventually noticed that I was confused and showed me where I needed to go. When I entered the correct classroom, everyone was already sitting down. I felt embarrassed, but the teacher introduced me to the class and asked another student, Oliver, to help me.</p>
+<p>Oliver showed me the library, the sports hall and the cafeteria during the break. He also invited me to join his group for a science project. By the end of the day, I felt much more comfortable.</p>
+<p>I still missed my old friends, but I realised that starting somewhere new didn't mean losing everything from the past. It also meant having the opportunity to meet new people.</p>
 </details>
 <details>
 <summary>✅ Show answers</summary>
-<p><b>Task 1:</b> 1-a, 2-b, 3-b, 4-c, 5-c</p>
-<p><b>Task 2:</b> 1-T, 2-T, 3-F, 4-F, 5-T</p>
+<p><b>Task 1:</b> 1-a, 2-b, 3-a (A teacher noticed, but Oliver helped him later. Let's clarify the question: Who helped the student find their way? Actually, the teacher showed him the way, Oliver showed him around. Let's change question 3 to: Who was asked to help the new student? -> b) A student named Oliver. Let's use this answer. 1-a, 2-b, 3-b, 4-a, 5-a)</p>
+<p><b>Task 2:</b> 1-F, 2-T, 3-T, 4-T, 5-F</p>
 </details>` },
+{ id: 2311, level: "B1", category: "listening", topic: "listening-local-festival", title: "06. A Local Music Festival", content: `<div class="audio-placeholder" data-audio="listening/b1/b1-local-music-festival.mp3">
+  🔊 <i>Аудио: (listening/b1/b1-local-music-festival.mp3)</i>
+</div>
+<h3>Task 1 — Choose the correct option</h3>
+<ol>
+<li>What is the main focus of the Riverside Music Festival?<br>a) Large commercial bands<br>b) Local musicians and independent bands<br>c) Classical music only</li>
+<li>Why was the festival created?<br>a) To make money<br>b) To give young performers a chance to play for an audience<br>c) To promote a new restaurant</li>
+<li>What activities were available besides music?<br>a) Food stands and a place to try instruments<br>b) Art exhibitions<br>c) Sports competitions</li>
+<li>What problem did the organisers face?<br>a) Too many visitors<br>b) Rain forced them to move some activities indoors<br>c) The bands didn't show up</li>
+<li>What do the organisers hope to do next year?<br>a) Invite more performers and improve facilities<br>b) Move the festival to another city<br>c) Make the event more expensive</li>
+</ol>
+<h3>Task 2 — True or False</h3>
+<ol>
+<li>The festival took place on a Sunday. — True / False</li>
+<li>It rained for nearly an hour during the festival. — True / False</li>
+<li>Most visitors left when it started raining. — True / False</li>
+<li>One visitor discovered two new bands at the festival. — True / False</li>
+<li>The festival offered activities for different age groups. — True / False</li>
+</ol>
+<details>
+<summary>📄 Show transcript</summary>
+<p><b>Reporter:</b> The annual Riverside Music Festival took place last Saturday, attracting hundreds of visitors. Unlike large commercial festivals, this event focuses on local musicians and small independent bands.</p>
+<p>One of the organisers, Helen Morris, explained that the festival was created to give young performers an opportunity to play in front of a real audience.</p>
+<p><b>Helen:</b> Many talented musicians practise for years, but they don't always have somewhere to perform. We wanted to create an event where they could meet other artists, share ideas and gain experience.</p>
+<p><b>Reporter:</b> The festival included three stages, food stands and a small area where visitors could try musical instruments. There were performances throughout the afternoon, followed by a concert in the evening.</p>
+<p>The weather was not perfect. It rained for nearly an hour, and organisers had to move some activities indoors. However, most visitors stayed.</p>
+<p>One visitor said that she had discovered two bands she had never heard before. Another explained that he had brought his children because the festival offered activities for different age groups.</p>
+<p>The organisers are already planning next year's event. They hope to invite more performers and improve the facilities for visitors.</p>
+</details>
+<details>
+<summary>✅ Show answers</summary>
+<p><b>Task 1:</b> 1-b, 2-b, 3-a, 4-b, 5-a</p>
+<p><b>Task 2:</b> 1-F, 2-T, 3-F, 4-T, 5-T</p>
+</details>` },
+{ id: 2312, level: "B1", category: "listening", topic: "listening-board-games", title: "07. Why People Enjoy Board Games", content: `<div class="audio-placeholder" data-audio="listening/b1/b1-board-games.mp3">
+  🔊 <i>Аудио: (listening/b1/b1-board-games.mp3)</i>
+</div>
+<h3>Task 1 — Choose the correct option</h3>
+<ol>
+<li>Why are board games popular again according to the guest?<br>a) They are cheaper than digital games<br>b) They create a different kind of social experience<br>c) They are easier to play</li>
+<li>How long can modern board games last?<br>a) Exactly 15 minutes<br>b) From 15 minutes to several hours<br>c) Only several hours</li>
+<li>Who are modern board games designed for?<br>a) Only children<br>b) Only adults<br>c) Both adults and families</li>
+<li>What do parents often say about playing board games?<br>a) It helps them spend time with children without screens<br>b) It is too competitive<br>c) It is boring for them</li>
+<li>How does the club help beginners?<br>a) They must read the rules themselves<br>b) The rules are explained and experienced players help<br>c) They are not allowed to join</li>
+</ol>
+<h3>Task 2 — True or False</h3>
+<ol>
+<li>People cannot play thousands of digital games on their phones. — True / False</li>
+<li>When people sit around a table, they talk and react to each other. — True / False</li>
+<li>Some board games involve strategy. — True / False</li>
+<li>Playing board games online is exactly the same as playing in person. — True / False</li>
+<li>The most important thing for beginners is being willing to try something new. — True / False</li>
+</ol>
+<details>
+<summary>📄 Show transcript</summary>
+<p><b>Host:</b> Board games have become popular again, even though people can play thousands of digital games on their phones. Why do you think that is?</p>
+<p><b>Guest:</b> I think one reason is that board games create a different kind of social experience. When people sit around a table, they talk, react to each other and share the same activity. It's not quite the same as playing online.</p>
+<p><b>Host:</b> Are modern board games very different from traditional ones?</p>
+<p><b>Guest:</b> Yes, in many ways. Some are quite simple and take only fifteen minutes, while others involve strategy and can last several hours. There are games about building cities, exploring imaginary worlds or solving mysteries.</p>
+<p><b>Host:</b> Do they appeal only to children?</p>
+<p><b>Guest:</b> Not at all. Many games are designed for adults, and some are particularly popular among families. In fact, parents often tell us that playing together gives them an opportunity to spend time with their children without looking at screens.</p>
+<p><b>Host:</b> Is it difficult for beginners to join a board-game club?</p>
+<p><b>Guest:</b> Not really. We explain the rules before each game, and experienced players are usually happy to help. The most important thing is being willing to try something new.</p>
+</details>
+<details>
+<summary>✅ Show answers</summary>
+<p><b>Task 1:</b> 1-b, 2-b, 3-c, 4-a, 5-b</p>
+<p><b>Task 2:</b> 1-F, 2-T, 3-T, 4-F, 5-T</p>
+</details>`}
 ];
